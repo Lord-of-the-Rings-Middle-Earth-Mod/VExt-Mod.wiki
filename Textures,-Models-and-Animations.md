@@ -7,9 +7,12 @@ In the following table are all missing textures listed. Type means whether it is
 | example | Block |
 
 # Models
-| Model | Filename | 
+The following table has all missing models listed. The type means what the model is meant for. 
+| Model | Type | 
 | --- | --- |
+| example | Block |
 
 # Animations
-| Animation | Filename | 
+| Animation | Mob | 
 | --- | --- |
+| example | hobbit |
