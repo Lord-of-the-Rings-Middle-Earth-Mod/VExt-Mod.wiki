@@ -32,7 +32,7 @@ The following table has all missing models listed. The type means what the model
 | --- | --- | --- |
 | Test | Test | Test |
 
-## Textures
+## Animations
 | Animation | Mob | Thanks To |
 | --- | --- | --- |
 | Test | Test | Test |
