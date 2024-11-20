@@ -141,7 +141,7 @@ The following table has all missing models listed. The type means what the model
 | potato_crate | Block |  |
 | tomato_crate | Block |  |
 | | | |
-| HibbitModel | Mob | Bakbar |
+| HobbitModel | Mob | Bakbar |
 
 ## Animations
 | Animation | Mob | Thanks To |
