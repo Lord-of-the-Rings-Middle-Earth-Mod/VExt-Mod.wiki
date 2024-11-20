@@ -43,24 +43,24 @@ The following table has all missing models listed. The type means what the model
 | cobbled_granite | Block | Ano_Jedt |
 | corn_crate_side | Block | |
 | corn_crate_top | Block | |
-| corn_crop_stage0 | | |
-| corn_crop_stage1 | | |
-| corn_crop_stage2 | | |
-| corn_crop_stage3 | | |
-| corn_crop_stage4 | | |
-| corn_crop_stage5 | | |
-| corn_crop_stage6 | | |
-| corn_crop_stage7 | | |
-| corn_crop_stage8 | | |
+| corn_crop_stage0 | Block | |
+| corn_crop_stage1 | Block | |
+| corn_crop_stage2 | Block | |
+| corn_crop_stage3 | Block | |
+| corn_crop_stage4 | Block | |
+| corn_crop_stage5 | Block | |
+| corn_crop_stage6 | Block | |
+| corn_crop_stage7 | Block | |
+| corn_crop_stage8 | Block | |
 | crate_bottom | Block | |
 | diorite_brick | Block | Ano_Jedt |
 | granite_brick | Block | Ano_Jedt |
 | lettuce_crate_side  | Block | |
 | lettuce_crate_top | Block | |
-| letuce_crop_stage0 | | |
-| letuce_crop_stage1 | | |
-| letuce_crop_stage2 | | |
-| letuce_crop_stage3 | | |
+| letuce_crop_stage0 | Block | |
+| letuce_crop_stage1 | Block | |
+| letuce_crop_stage2 | Block | |
+| letuce_crop_stage3 | Block | |
 | pine_leaves | Block | Bakbar |
 | pine_log | Block | Bakbar |
 | pine_log_top | Block | Bakbar |
@@ -68,7 +68,7 @@ The following table has all missing models listed. The type means what the model
 | pine_planks_door_bottom | Block | Bakbar |
 | pine_planks_door_top | Block | Bakbar |
 | pine_planks_trapdoor | Block | Bakbar |
-| pine_sapling | | Bakbar |
+| pine_sapling | Block | Bakbar |
 | pine_wood | Block | Bakbar |
 | potato_crate_side | Block | |
 | potato_crate_top | Block | |
@@ -80,19 +80,19 @@ The following table has all missing models listed. The type means what the model
 | tin_ore | Block | Bakbar |
 | tomato_crate_side | Block | |
 | tomato_crate_top | Block | |
-| tomato_crop_stage0 | | |
-| tomato_crop_stage1 | | |
-| tomato_crop_stage2 | | |
-| tomato_crop_stage3 | | |
-| tomato_crop_stage4 | | |
-| tomato_crop_stage5 | | |
-| wild_beetroot | | |
-| wild_carrot | | |
-| wild_corn_bottom | | |
-| wild_corn_top | | |
-| wild_lettuce | | |
-| wild_potato | | |
-| wild_tomato | | |
+| tomato_crop_stage0 | Block | |
+| tomato_crop_stage1 | Block | |
+| tomato_crop_stage2 | Block | |
+| tomato_crop_stage3 | Block | |
+| tomato_crop_stage4 | Block | |
+| tomato_crop_stage5 | Block | |
+| wild_beetroot | Block | |
+| wild_carrot | Block | |
+| wild_corn_bottom | Block | |
+| wild_corn_top | Block | |
+| wild_lettuce | Block | |
+| wild_potato | Block | |
+| wild_tomato | Block | |
 
 ## Models
 | Models | Type | Thanks To |
