@@ -78,8 +78,8 @@ The following table has all missing models listed. The type means what the model
 | stripped_pine_wood | Block | Bakbar |
 | tin_block | Block | Bakbar |
 | tin_ore | Block | Bakbar |
-| tomato_crate_side | Block | |
-| tomato_crate_top | Block | |
+| tomato_crate_side | Block | marja2000. |
+| tomato_crate_top | Block | marja200. |
 | tomato_crop_stage0 | Block | |
 | tomato_crop_stage1 | Block | |
 | tomato_crop_stage2 | Block | |
@@ -93,13 +93,60 @@ The following table has all missing models listed. The type means what the model
 | wild_lettuce | Block | |
 | wild_potato | Block | |
 | wild_tomato | Block | |
+| | | |
+| pine_boat | Entity | |
+| pine_boat (chest) | Entity | |
+| hobbit_1 | Entity | Bakbar |
+| hobbit_2 | Entity | Bakbar|
+| pine (sing) | Entity | |
+| pine (hanging sign) | Entity | |
+| | | |
+| | gui | |
+| | | |
+| baked_tomato | Item | |
+| bronze_axe | Item | Ano_Jedt |
+| bronze_boots | Item | Ano_Jedt |
+| bronze_chestplate | Item | Ano_Jedt |
+| bronze_helmet | Item | Ano_Jedt |
+| bronze_hoe | Item | Ano_Jedt |
+| bronze_ingot | Item | |
+| bronze_leggings | Item | Ano_Jedt |
+| bronze_pickaxe | Item | Ano_Jedt |
+| bronze_shovel | Item | Ano_Jedt |
+| bronze_sword | Item | Ano_Jedt |
+| cooked_corn | Item | |
+| corn | Item | |
+| corn_seed | Item | |
+| hanging_pine_sign | Item | |
+| lettuce | Item | |
+| pine_boat | Item | |
+| pine_chest_boat | Item | |
+| pine_planks_door | Item | |
+| pine_sign | Item | |
+| raw_tin | Item | Bakbar |
+| tin_ingot | Item | Bakbar |
+| tomato | Item | |
+| tomato_seeds | Item | |
+| | | |
+| bronze_layer_1 | armor | Ano_Jedt |
+| bronze_layer_2 | armor | Ano_Jedt |
 
 ## Models
 | Models | Type | Thanks To |
 | --- | --- | --- |
-| Test | Test | Test |
+| beetroot_crate | Block |  |
+| carrot_crate| Block |  |
+| corn_crate | Block |  |
+| lettuce_crate | Block |  |
+| potato_crate | Block |  |
+| tomato_crate | Block |  |
+| | | |
+| HibbitModel | Mob | Bakbar |
 
 ## Animations
 | Animation | Mob | Thanks To |
 | --- | --- | --- |
-| Test | Test | Test |
+| Walking | Hobbit | Bakbar |
+| Running | Hobbit | Bakbar |
+| Chilling | Hobbit | Bakbar |
+| Idle | Hobbit | Bakbar |
