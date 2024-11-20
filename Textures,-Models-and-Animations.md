@@ -79,7 +79,7 @@ The following table has all missing models listed. The type means what the model
 | tin_block | Block | Bakbar |
 | tin_ore | Block | Bakbar |
 | tomato_crate_side | Block | marja2000. |
-| tomato_crate_top | Block | marja200. |
+| tomato_crate_top | Block | marja2000. |
 | tomato_crop_stage0 | Block | |
 | tomato_crop_stage1 | Block | |
 | tomato_crop_stage2 | Block | |
