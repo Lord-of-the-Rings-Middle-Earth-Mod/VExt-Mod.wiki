@@ -1,5 +1,10 @@
 Following you will find a in depth description of all workflows used within this open source project.
 
+| Table of Contents                                                  |
+|:-------------------------------------------------------------------|
+| [Bug Report](#bug-report)                      |
+| [Suggestions](#suggestions)        |
+
 # Bug Report
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
