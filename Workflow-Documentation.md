@@ -3,7 +3,7 @@ Following you will find a in depth description of all workflows used within this
 | Table of Contents                                                  |
 |:-------------------------------------------------------------------|
 | [Bug Report](#bug-report)                      |
-| [Suggestions](#suggestions)        |
+| [Suggestion](#suggestion)        |
 
 # Bug Report
 ## Reporting the Bug
