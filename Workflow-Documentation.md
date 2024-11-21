@@ -37,3 +37,11 @@ Maintainers will release a hotfix for critical bugs, as soon as the bug-fix has 
 Alongside the release we will note the bugfix in the changelog and release-notes, in both cases the initial bug-reporter will be mentioned as such.
 
 # Suggestion
+## Making a suggestion
+Suggestions can be submitted either on our [discord]() or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
+
+## Open discussion
+
+## Voting
+
+## Final decision
