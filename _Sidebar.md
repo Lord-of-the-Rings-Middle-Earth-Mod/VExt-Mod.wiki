@@ -6,7 +6,7 @@
 - [Workflow Overview](Workflow-Documentation)
 - [Coding Guidelines](Coding-Guidelines)
 
-### Resource Documentation
+### Mod Resource Lists
 - [Art Overview](Textures,-Models-and-Animations)
 - [Translation Overview](Translation-files)
 
