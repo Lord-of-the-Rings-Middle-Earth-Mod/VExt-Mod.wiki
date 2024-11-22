@@ -4,6 +4,7 @@
 ### Project Documentation
 - [Document Overview](Document-Overview)
 - [Workflow Overview](Workflow-Documentation)
+- [Coding Guidelines](Coding-Guidelines)
 
 ### Resource Documentation
 - [Art Overview](Textures,-Models-and-Animations)
