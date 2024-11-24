@@ -57,6 +57,7 @@ Wildcard imports should be avoided, however if you think that one would be justi
 
 ### Source File Organisation
 All source files should be following the same structure:
+- class, interface, etc. statement
 - static fields
 - normal fields
 - constructors
