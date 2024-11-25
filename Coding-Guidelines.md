@@ -91,6 +91,48 @@ Those groups should than be ordered alphabetical, with variations of the same bl
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
 # Formatting
+## Braces
+### Optional Braces
+Braces should always be present for `if`, `else`, `for`, `do` and `while` statements, no matter if the body would fit into a single line or is empty.
+`switch case`-statements should also always have braces.
+
+Optional braces for statements like a lambda expression remain optional only if the statement fits within the same line.
+
+### Braces around Blocks
+If a block is not empty following guidelines are in effect for the braces:
+- No line break before the opening brace, but a space
+- Line break after the opening brace and before the closing brace
+- Line break after the closing brace, unless a follow-up statement like `else if`, `else`, `catch` or `finally` is used.
+
+Examples:
+```java
+//this is how it should be
+if (condition()) {
+    try {
+        something();
+    } catch (ProblemException e) {
+        handleException();
+    } finally {
+        closeSomething();
+    }
+} else if (conditionTwo()) {
+    somethingElse();
+} else {
+    fallback();
+}
+```
+
+If a block is empty, the opening and closing braces are put on the same line as the statement
+Examples:
+```java
+//this is how it should be
+void doNothing () {}
+
+//this is how it shouldn´t be
+void doNothingElse () {
+}
+```
+
 ## Indentation
 - We use tabs for indentation not spaces
 - No trailing white-spaces
