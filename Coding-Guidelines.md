@@ -10,7 +10,7 @@ Source Files need to be encoded with `UTF-8`.
 > 2. Navigate to `Editor > File Encodings`
 
 # File Structure
-###Java File Structure
+## Java File Structure
 A Java Source File should always have the following structure
 - [License and Copyright notice](#License-and-Copyright)
 - Package statement
@@ -99,6 +99,7 @@ Braces should always be present for `if`, `else`, `for`, `do` and `while` statem
 Optional braces for statements like a lambda expression remain optional only if the statement fits within the same line.
 
 ### Braces around Blocks
+We use the K&R style for braces
 If a block is not empty following guidelines are in effect for the braces:
 - No line break before the opening brace, but a space
 - Line break after the opening brace and before the closing brace
@@ -134,7 +135,7 @@ void doNothingElse () {
 ```
 
 ## Indentation
-- We use tabs for indentation not spaces
+- 4 spaces are the unit of indentation, we use only tabs for those (the mix allowed by the java convention will end up a mess)
 - No trailing white-spaces
 
 # Naming
