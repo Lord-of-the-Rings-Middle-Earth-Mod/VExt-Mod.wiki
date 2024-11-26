@@ -46,7 +46,7 @@ Before posting a suggestion, please make sure it isn´t already planned on our [
 
 Please give as much context alongside your suggestion as you can and describe it as detailed as possible. That will allow us to understand your idea better without having to ask everything from you first. If you are suggesting something with textures, please provide an example if possible.
 
-For more information on how to properly make a suggestion check out https://nohello.net/en/
+For more information on how to properly make a suggestion check out https://nohello.net/en/ and https://xyproblem.info/
 
 ## Open discussion
 Once a suggestion has been submitted via discord or GitHub, we leave it to be discussed for some time. During that discussion everyone is welcome to partake and voice their opinion, maybe add to the suggestion or change parts of it.
