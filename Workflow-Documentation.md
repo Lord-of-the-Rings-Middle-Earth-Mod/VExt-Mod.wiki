@@ -38,10 +38,29 @@ Alongside the release we will note the bugfix in the changelog and release-notes
 
 # Suggestion
 ## Making a suggestion
-Suggestions can be submitted either on our [discord]() or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
+Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
+
+Before posting a suggestion, please make sure it isn´t already planned on our [Roadmap](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/master/ROADMAP.md) or has already been posted to [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or [GitHub](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
+
+Please give as much context alongside your suggestion as you can and describe it as detailed as possible. That will allow us to understand your idea better without having to ask everything from you first. If you are suggesting something with textures, please provide an example if possible.
 
 ## Open discussion
+Once a suggestion has been submitted via discord or GitHub, we leave it to be discussed for some time. During that discussion everyone is welcome to partake and voice their opinion, maybe add to the suggestion or change parts of it.
+
+After the discussions have slowed down or don´t add to the suggestion anylonger, maintainers will take the input and the discussions and summarise them. The summary will be posted to the suggestion post alongside a status update, saying the suggestion is now entering the voting phase.
 
 ## Voting
+Before anything regarding the voting is done, the Lead-Maintainers check whether the suggestion contradicts the roadmap, plans or vision for the mod. Should that be the case, the suggestion will be denied and a status update alongside a reason for said decision will be posted in the suggestion post.
+*The above case should be the exception as the project is intended to be a community driven project.*
+
+During the voting phase, the maintainers will decide whether a full community-vote, a contributor vote or a maintainer vote will be hold regarding the suggestion. 
+
+Topics that have been controversial during the discussion already or are broad/large suggestions, will be decided with community votes, while smaller scale topics will be decided by contributors. Should community or contributor votes not yield clear or good results, maintainers will be holding a "tie-breaker" vote. In rare cases, decisions will be made by maintainers only.
+
+At the end of the voting, the result of the vote will be posted in the suggestion-post alongside a status update.
 
 ## Final decision
+After the voting, a draft for how the suggestion will be implemented will be created by maintainers.
+Once finished the draft will be posted in the suggestion-post to get feedback from the community in order to include the community in the decision making process.
+
+The final draft will than be shared and a final vote will be hold whether the draft should be implemented or not. Once the vote is over and the draft has been accepted by the vote, it will be added as planned feature to the Roadmap and issues will be added to the backlog.
