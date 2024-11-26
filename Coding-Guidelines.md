@@ -5,23 +5,21 @@ This document defines the coding guidelines for the source files of the Lord of 
 |:-------------------------------------------------------------------|
 | [Introduction](#introduction)                                     |
 | [Source File Basics](#source-file-basics)                         |
-| &nbsp;&nbsp;&nbsp;&nbsp;[File Encoding](#file-encoding)           |
-| &nbsp;&nbsp;&nbsp;&nbsp;[File Structure](#file-structure)         |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Java File Structure](#java-file-structure) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[License and Copyright](#license-and-copyright) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Import Statements](#import-statements) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source File Organisation](#source-file-organisation) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Translation File Structure](#translation-file-structure) |
 | [Formatting](#formatting)                                         |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Braces](#braces)                         |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Optional Braces](#optional-braces) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Braces Around Blocks](#braces-around-blocks) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Indentation](#indentation)               |
 | [Naming](#naming)                                                 |
 | [Comments and Documentation](#comments-and-documentation)         |
 
 
 # Source File Basics
+|**Content**|
+|---|
+| [File Encoding](#file-encoding)           |
+| [File Structure](#file-structure)         |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Java File Structure](#java-file-structure) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[License and Copyright](#license-and-copyright) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Import Statements](#import-statements) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source File Organisation](#source-file-organisation) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Translation File Structure](#translation-file-structure) |
 ## File Encoding
 Source Files need to be encoded with `UTF-8`.
 
@@ -111,6 +109,12 @@ Those groups should than be ordered alphabetical, with variations of the same bl
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
 # Formatting
+| **Content** |
+| --- |
+| [Braces](#braces)                         |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Optional Braces](#optional-braces) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Braces Around Blocks](#braces-around-blocks) |
+| [Indentation](#indentation)               |
 ## Braces
 ### Optional Braces
 Braces should always be present for `if`, `else`, `for`, `do` and `while` statements, no matter if the body would fit into a single line or is empty.
