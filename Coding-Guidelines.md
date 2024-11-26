@@ -1,12 +1,25 @@
 # Introduction
 This document defines the coding guidelines for the source files of the Lord of the Rings Middle Earth Mod. During a Pull Request the Reviewer will be checking for the listed guidelines. If they are not met, the Pull Request is going to be denied.
 
-| Table of Contents                                                  |
+| **Table of Contents**                                             |
 |:-------------------------------------------------------------------|
-| [Source File Basics](#source-file-basics)                          |
-|[Formatting](#formatting)                                           |
-|[Naming](#naming)                                                   |
-|[Comments and Documentation](#comments-and-documentation)           |
+| [Introduction](#introduction)                                     |
+| [Source File Basics](#source-file-basics)                         |
+| &nbsp;&nbsp;&nbsp;&nbsp;[File Encoding](#file-encoding)           |
+| &nbsp;&nbsp;&nbsp;&nbsp;[File Structure](#file-structure)         |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Java File Structure](#java-file-structure) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[License and Copyright](#license-and-copyright) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Import Statements](#import-statements) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source File Organisation](#source-file-organisation) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Translation File Structure](#translation-file-structure) |
+| [Formatting](#formatting)                                         |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Braces](#braces)                         |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Optional Braces](#optional-braces) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Braces Around Blocks](#braces-around-blocks) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Indentation](#indentation)               |
+| [Naming](#naming)                                                 |
+| [Comments and Documentation](#comments-and-documentation)         |
+
 
 # Source File Basics
 ## File Encoding
