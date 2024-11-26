@@ -10,6 +10,8 @@ Following you will find a in depth description of all workflows used within this
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
 Please provide as much and as detailed information as you can.
 
+For further information on how to report a bug check out https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
+
 ## Planning a fix
 Once we recive a bug-report the maintainers will turn the bug-report into an issue for the [bug-list](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/6).
 
@@ -43,6 +45,8 @@ Suggestions can be submitted either on our [discord](https://discord.com/channel
 Before posting a suggestion, please make sure it isn´t already planned on our [Roadmap](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/master/ROADMAP.md) or has already been posted to [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or [GitHub](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
 
 Please give as much context alongside your suggestion as you can and describe it as detailed as possible. That will allow us to understand your idea better without having to ask everything from you first. If you are suggesting something with textures, please provide an example if possible.
+
+For more information on how to properly make a suggestion check out https://nohello.net/en/
 
 ## Open discussion
 Once a suggestion has been submitted via discord or GitHub, we leave it to be discussed for some time. During that discussion everyone is welcome to partake and voice their opinion, maybe add to the suggestion or change parts of it.
