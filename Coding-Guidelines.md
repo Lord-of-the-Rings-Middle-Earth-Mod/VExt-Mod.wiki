@@ -1,6 +1,13 @@
 # Introduction
 This document defines the coding guidelines for the source files of the Lord of the Rings Middle Earth Mod. During a Pull Request the Reviewer will be checking for the listed guidelines. If they are not met, the Pull Request is going to be denied.
 
+| Table of Contents                                                  |
+|:-------------------------------------------------------------------|
+| [Source File Basics](#source-file-basics)                          |
+|[Formatting](#formatting)                                           |
+|[Naming](#naming)                                                   |
+|[Comments and Documentation](#comments-and-documentation)           |
+
 # Source File Basics
 ## File Encoding
 Source Files need to be encoded with `UTF-8`.
@@ -140,4 +147,4 @@ void doNothingElse () {
 
 # Naming
 
-# Javadoc
+# Comments and Documentation
