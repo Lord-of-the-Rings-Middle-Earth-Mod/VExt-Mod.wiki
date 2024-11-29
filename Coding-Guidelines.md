@@ -152,6 +152,13 @@ Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members ar
 
 ## Spaces
 
+## Wrapping and Braces
+
+## Blank Lines
+
+## JavaDoc
+
+## Imports
 
 # Naming
 
