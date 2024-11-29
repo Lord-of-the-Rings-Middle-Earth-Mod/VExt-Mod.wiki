@@ -2,24 +2,24 @@
 This document defines the coding guidelines for the source files of the Lord of the Rings Middle Earth Mod. During a Pull Request the Reviewer will be checking for the listed guidelines. If they are not met, the Pull Request is going to be denied.
 
 | **Table of Contents**                                             |
-|:-------------------------------------------------------------------|
+|:------------------------------------------------------------------|
 | [Introduction](#introduction)                                     |
 | [Source File Basics](#source-file-basics)                         |
-| [Formatting](#formatting)                                         |
+| [Style Guide](#style-guide)                                       |
 | [Naming](#naming)                                                 |
 | [Comments and Documentation](#comments-and-documentation)         |
 
 
 # Source File Basics
-|**Content**|
-|---|
-| [File Encoding](#file-encoding)           |
-| [File Structure](#file-structure)         |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Java File Structure](#java-file-structure) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[License and Copyright](#license-and-copyright) |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Import Statements](#import-statements) |
+| **Content**                                                                                           |
+|-------------------------------------------------------------------------------------------------------|
+| [File Encoding](#file-encoding)                                                                       |
+| [File Structure](#file-structure)                                                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Java File Structure](#java-file-structure)                                   |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[License and Copyright](#license-and-copyright)       |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Import Statements](#import-statements)               |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source File Organisation](#source-file-organisation) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Translation File Structure](#translation-file-structure) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Translation File Structure](#translation-file-structure)                     |
 ## File Encoding
 Source Files need to be encoded with `UTF-8`.
 
@@ -109,13 +109,13 @@ Those groups should than be ordered alphabetical, with variations of the same bl
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
 # Formatting
-| **Content** |
-| --- |
-| [Code Styles](#code-styles) |
+| **Content**                                                                               |
+|-------------------------------------------------------------------------------------------|
+| [Code Styles](#code-styles)                                                               |
 | &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for IntelliJ](#using-the-code-style-xml-for-intellij) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for Eclipse](#using-the-code-style-xml-for-eclipse) |
-| [Tabs and Indents](#tabs-and-indents) |
-| [Spaces](#spaces) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for Eclipse](#using-the-code-style-xml-for-eclipse)   |
+| [Tabs and Indents](#tabs-and-indents)                                                     |
+| [Spaces](#spaces)                                                                         |
 ## Code Styles
 The following formatting guidelines are defined within a Code Style, you can get the Code Style for [IntelliJ](), as well as for [Eclipse]() as XML.
 It is advised to use those XMLs, as it makes following the Style Guide a lot easier. If you do not want to use the XMLs you need to follow the Style Guide **manually**, as pull requests that don´t follow our Style Guide will be rejected.
@@ -151,6 +151,7 @@ To activate the automatic reformatting upon commiting, open the commit window an
 Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members are indented, empty lines are not indented at all.
 
 ## Spaces
+
 
 ## Wrapping and Braces
 
