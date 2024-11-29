@@ -148,7 +148,7 @@ To activate the automatic reformatting upon commiting, open the commit window an
 *As I myself use IntelliJ and have little to no experience with Eclipse I can´t provide an explanation how to use them with Eclipse. If you happen to know how to use the Code Style XML with Eclipse, I´d be greatful if you could write up a small tutorial for this wiki.*
 
 ## Tabs and Indents
-Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members are indented once, empty lines are not indented at all.
+Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members are indented, empty lines are not indented at all.
 
 ## Spaces
 
