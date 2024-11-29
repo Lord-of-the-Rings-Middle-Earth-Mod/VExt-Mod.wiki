@@ -64,7 +64,5 @@ Topics that have been controversial during the discussion already or are broad/l
 At the end of the voting, the result of the vote will be posted in the suggestion-post alongside a status update.
 
 ## Final decision
-After the voting, a draft for how the suggestion will be implemented will be created by maintainers.
-Once finished the draft will be posted in the suggestion-post to get feedback from the community in order to include the community in the decision making process.
-
-The final draft will than be shared and a final vote will be hold whether the draft should be implemented or not. Once the vote is over and the draft has been accepted by the vote, it will be added as planned feature to the Roadmap and issues will be added to the backlog.
+Once voting is done, the maintainers will create a draft for the implementation. When it is finalized, the draft will be posted in the suggestion-thread for another community feedback. This is the last chance to make small changes (fine tuning) and raise objections (if someone fears that the implementation could cause problems).
+If there are no major problems, the draft will be added to the roadmap and a GitHub Issue will be created for the Backlog.
