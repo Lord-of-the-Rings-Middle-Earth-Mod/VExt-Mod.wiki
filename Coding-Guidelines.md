@@ -111,56 +111,47 @@ This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and C
 # Formatting
 | **Content** |
 | --- |
-| [Braces](#braces)                         |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Optional Braces](#optional-braces) |
-| &nbsp;&nbsp;&nbsp;&nbsp;[Braces Around Blocks](#braces-around-blocks) |
-| [Indentation](#indentation)               |
-## Braces
-### Optional Braces
-Braces should always be present for `if`, `else`, `for`, `do` and `while` statements, no matter if the body would fit into a single line or is empty.
-`switch case`-statements should also always have braces.
+| [Code Styles](#code-styles) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for IntelliJ](#using-the-code-style-xml-for-intellij) |
+| &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for Eclipse](#using-the-code-style-xml-for-eclipse) |
+| [Tabs and Indents](#tabs-and-indents) |
+| [Spaces](#spaces) |
+## Code Styles
+The following formatting guidelines are defined within a Code Style, you can get the Code Style for [IntelliJ](), as well as for [Eclipse]() as XML.
+It is advised to use those XMLs, as it makes following the Style Guide a lot easier. If you do not want to use the XMLs you need to follow the Style Guide **manually**, as pull requests that don´t follow our Style Guide will be rejected.
 
-Optional braces for statements like a lambda expression remain optional only if the statement fits within the same line.
+If you are using our Code Styles to automatically reformat your code, you can skip the rest of the Formatting section, as all of these guidelines are implemented in our Code Style. The following section would than be [Naming](#naming)
 
-### Braces around Blocks
-We use the K&R style for braces
-If a block is not empty following guidelines are in effect for the braces:
-- No line break before the opening brace, but a space
-- Line break after the opening brace and before the closing brace
-- Line break after the closing brace, unless a follow-up statement like `else if`, `else`, `catch` or `finally` is used.
+### Using the Code Style XML for IntelliJ
+#### Importing the Scheme to IntelliJ
+If you want to import the Code Style to IntelliJ, go to `File -> Settings`. 
+Under `Editor -> Code Style` you will find a selection for a Project Scheme or a Default Scheme, and next to it a Gear-Icon.
+Clicking on the Gear-Icon, a menu will pop up, where you have the option `Import Scheme`. 
+You want to import the `IntelliJ IDEA code style XML` and than simply navigate to where you saved the downloaded file.
 
-Examples:
-```java
-//this is how it should be
-if (condition()) {
-    try {
-        something();
-    } catch (ProblemException e) {
-        handleException();
-    } finally {
-        closeSomething();
-    }
-} else if (conditionTwo()) {
-    somethingElse();
-} else {
-    fallback();
-}
-```
+Our Scheme is covering Java, Json and Markdown, as those are the languages used within this project.
 
-If a block is empty, the opening and closing braces are put on the same line as the statement
-Examples:
-```java
-//this is how it should be
-void doNothing () {}
+#### Activating/Using the Scheme
+You can use the Scheme to manually reformat a code fragment, a complete file, module or directory. You can also use the Scheme to automatically reformat on saving a file, or on commiting. 
 
-//this is how it shouldn´t be
-void doNothingElse () {
-}
-```
+To manually reformat a code fragment, select what you wish to reformat and press `Ctrl + alt + L` or go to `Code -> Reformat Code` in the main menu.
+If you don´t select a code fragement, the whole opened file will be reformatted. 
 
-## Indentation
-- 4 spaces are the unit of indentation, we use only tabs for those (the mix allowed by the java convention will end up a mess)
-- No trailing white-spaces
+If you wish to reformat a file without opening it, right click it in the project overview and select `Reformat Code`. Check all boxes that you need and hit `Run. If you want to reformat multiple files at once, you can select them while holding Shift and than do as with a single file.
+The reformating of a module or directory works the same way.
+
+To activate the automatic reformatting upon saving, go to the settings -> tools -> Actions on Save. There you can enable the reformat on save option.
+
+To activate the automatic reformatting upon commiting, open the commit window and click the gear-icon. There you can activate `Reformat code`. This option will than reformat all lines you changed, once you commit them.
+
+### Using the Code Style XML for Eclipse
+*As I myself use IntelliJ and have little to no experience with Eclipse I can´t provide an explanation how to use them with Eclipse. If you happen to know how to use the Code Style XML with Eclipse, I´d be greatful if you could write up a small tutorial for this wiki.*
+
+## Tabs and Indents
+Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members are indented once, empty lines are not indented at all.
+
+## Spaces
+
 
 # Naming
 
