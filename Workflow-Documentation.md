@@ -13,7 +13,7 @@ Please provide as much and as detailed information as you can.
 For further information on how to report a bug check out https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
 
 ## Planning a fix
-Once we recive a bug-report the maintainers will turn the bug-report into an issue for the [bug-list](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/6).
+Once we receive a bug-report the maintainers will turn the bug-report into an issue for the [bug-list](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/6).
 
 In order to allow a proper issue, the maintainer will gather as much information, if the information is not given in the bug-report, we might try to contact you (the reporter of the bug). If further Testing is required to figure out the scale of the bug, we might ask our Testing Contributors to test that as well.
 
@@ -26,7 +26,7 @@ Critical bugs are any and all bugs, that make the mod unplayable or render one o
 
 Bugs with a High priority are bugs that vastly impact the players experience with the mod, but don´t render something completely unusable. While they don´t call for a hotfix, we strive to always fix those with the next release.
 
-A bug with medium priority is something, that while noticable doesn´t impact the players experience as much. They don´t block any release and have the same priority as the feature issues. This means they will be fixed whenever someone chooses to fix them.
+A bug with medium priority is something, that while noticeable doesn´t impact the players experience as much. They don´t block any release and have the same priority as the feature issues. This means they will be fixed whenever someone chooses to fix them.
 
 Low priority bugs are bugs, that are barely noticable. While again our goal is to fix any known bugs, those with low priority will also be marked as `good first issue` in order to give people something to get to know the project.
 
