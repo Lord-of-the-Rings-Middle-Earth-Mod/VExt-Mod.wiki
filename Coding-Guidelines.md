@@ -41,19 +41,18 @@ Each of the above sections should be separated by a blank line.
 Each source file as mentioned above needs to contain the License and Copyright at the very top.
 ```java
 /*
- * Copyright (c) 2024
- * Authors/Developers: Anedhel (Moritz Rohleder)
+ * Copyright (c) 2024-2024
+ * Authors/Developers are listed in the CONTRIBUTING.md
  *
- * This program is free software: you can redistribute it and/or modify
+ * lord-of-the-rings-middle-earth is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * This program is distributed in the hope that it will be useful,
+ * lord-of-the-rings-middle-earth is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
  * GNU General Public License for more details.
- *
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <https://www.gnu.org/licenses/>.
  */
@@ -108,7 +107,7 @@ Within those sections of translations they should be grouped by vanilla addition
 Those groups should than be ordered alphabetical, with variations of the same block being group together.
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
-# Formatting
+# Style Guide
 | **Content**                                                                               |
 |-------------------------------------------------------------------------------------------|
 | [Code Styles](#code-styles)                                                               |
@@ -116,6 +115,11 @@ This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and C
 | &nbsp;&nbsp;&nbsp;&nbsp;[Code Style for Eclipse](#using-the-code-style-xml-for-eclipse)   |
 | [Tabs and Indents](#tabs-and-indents)                                                     |
 | [Spaces](#spaces)                                                                         |
+| [Wrapping and Braces](#wrapping-and-braces)                                               |
+| [Blank Lines](#blank-lines)                                                               |
+| [JavaDoc](#javadoc)                                                                       |
+| [Imports](#imports)                                                                       |
+| [Arrangement](#arrangement)                                                             |
 ## Code Styles
 The following formatting guidelines are defined within a Code Style, you can get the Code Style for [IntelliJ](), as well as for [Eclipse]() as XML.
 It is advised to use those XMLs, as it makes following the Style Guide a lot easier. If you do not want to use the XMLs you need to follow the Style Guide **manually**, as pull requests that don´t follow our Style Guide will be rejected.
@@ -148,7 +152,7 @@ To activate the automatic reformatting upon commiting, open the commit window an
 *As I myself use IntelliJ and have little to no experience with Eclipse I can´t provide an explanation how to use them with Eclipse. If you happen to know how to use the Code Style XML with Eclipse, I´d be greatful if you could write up a small tutorial for this wiki.*
 
 ## Tabs and Indents
-Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members are indented, empty lines are not indented at all.
+Tabs are used to indent, with a Tab-size of 4 spaces. Top level class members are indented, empty lines are not indented at all.
 
 ## Spaces
 
@@ -158,8 +162,47 @@ Tabs are used to indent, with a Tab-sice of 4 spaces. Top level class members ar
 ## Blank Lines
 
 ## JavaDoc
+JavaDoc should be wrapped just like code. Try to wrap at 80-100 characters, never have a line longer than 120 characters.
+When wrapping a tag description, indent the next line, so it´s clear that it is for one tag. When wrapping the normal description, don´t indent or align the text.
+JavaDoc should always have the leading `*` on each line. All exceptions, parameters and the return value are to be tagged, and should always have a description. When updating the method and a tag becomes invalid, remove it. We use `@throws` rather than `@exception`.
+Empty lines within the description part are marked with `<p>`, while between the description and the tags we keep one empty line without the paragraph marker. The start- and end-marker of the JavaDoc is always on a seperate line, even when the comment is just one line.
+
+```java
+/**
+ * This is a method description that is
+ * long enough to exceed right margin.
+ * <p>
+ * Another paragraph of the description
+ * placed after blank line.
+ * <p/>
+ * Last line of the description.
+ *
+ * @param i short description
+ * @param longParameterName long named
+ * 		parameter description
+ * @return return description.
+ * @throws XXXException description.
+ */
+```
 
 ## Imports
+Always import single classes, only if you import at least 5 classes from the same directory, shorten it with `*`.
+```java
+import me.anedhel.lotr.LordOfTheRingsMiddleEarthMod;
+import me.anedhel.lotr.block.ModBlocks;
+import me.anedhel.lotr.block.ModOreType;
+import me.anedhel.lotr.block.ModStoneType;
+import me.anedhel.lotr.block.ModWoodType;
+```
+Would another class be imported from the module `me.anedhel.lotr.block`, it could be changed to `me.anedhel.lotr.block.*`.
+
+## Arrangement
+Always keep, getter and setter methods together.
+Override-methods should be kept together as well and also be ordered by name.
+
+```java
+//ToDo: Example for the Arrangement of those
+```
 
 # Naming
 
