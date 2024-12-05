@@ -121,7 +121,7 @@ This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and C
 | [Imports](#imports)                                                                       |
 | [Arrangement](#arrangement)                                                             |
 ## Code Styles
-The following formatting guidelines are defined within a Code Style, you can get the Code Style for [IntelliJ](), as well as for [Eclipse]() as XML.
+The following formatting guidelines are defined within a Code Style, you can get the Code Style [here](https://drive.google.com/drive/folders/1FFI7ZD5DACWr8cusinWP7l2shXoYIYsO?usp=sharing) as XML for IntelliJ or Eclipse, as well as editor-config file.
 It is advised to use those XMLs, as it makes following the Style Guide a lot easier. If you do not want to use the XMLs you need to follow the Style Guide **manually**, as pull requests that don´t follow our Style Guide will be rejected.
 
 If you are using our Code Styles to automatically reformat your code, you can skip the rest of the Formatting section, as all of these guidelines are implemented in our Code Style. The following section would than be [Naming](#naming)
@@ -155,11 +155,64 @@ To activate the automatic reformatting upon commiting, open the commit window an
 Tabs are used to indent, with a Tab-size of 4 spaces. Top level class members are indented, empty lines are not indented at all.
 
 ## Spaces
+For better readability of the code, spaces should be placed properly.
+When using a binary operator, always surround it with spaces `a + b = c`, while unary operators don´t have spaces `a++`. The ternary operator is handled the same way as the binary operators `a > b ? a : b`. The Lambda-arrow is considered a binary operator, same with the colon in foreach `for(int a : X)` and type bounds. When referring to a method by the double colon, don´t surround it with spaces `this::method`.
 
+When opening braces `{`, have a space before them, unless it´s for an array initialization. When closing braces and they are followed by a keyword (`else`, `while`, `catch`, `finally` and similar), separate the closing brace from the keyword with a space. 
+
+Within braces, as well as parentheses no spaces are used after the opening, nor before the closing brace/parenthesis, same with `<>`.
+Before the opening parentheses no spaces are used as well.
+Before `,` or `;` we never use spaces, but always after. The exception is the end of line `;`, as we don´t have any trailing spaces.
+
+When using type-casts or type arguments, we follow the closing `>` with a space.
 
 ## Wrapping and Braces
 
+
 ## Blank Lines
+To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
+When using blank lines to separate the code, always use one blank line, never more.
+We separate following parts with blank lines:
+- header
+- package
+- imports
+- class declaration
+
+After the class header/declaration always leave one blank line before doing the declarations.
+The declarations of the variables should be properly grouped.
+
+When writing methods, always leave a blank line before and after each method. The only exception is on the very last method of the class, between the closing brace of the class declaration and the closing brace of the last method is no blank line.
+
+```java
+/*
+ * Copyright notice
+ * ...
+ */
+
+package me.anedhel.lotrmiddleearth;
+
+import net.fabricmc.api.ModInitializer; //General Fabric Imports
+
+import org.slf4j.Logger; //General Java Imports
+import org.slf4j.LoggerFactory;
+
+public class LordOfTheRingsMiddleEarthMod implements ModInitializer {
+
+	public static final String MOD_ID = "lotr";
+        public static final String COPYRIGHT =
+			"LotR ME Mod Copyright notice";
+
+	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);	
+
+	@Override
+	public void onInitialize() {
+		LOGGER.info("The Lord of the Rings Mod starts to initialise.");
+		LOGGER.info(COPYRIGHT); //Logging the Copyright notice as defined in the GNU General Public License
+
+		LOGGER.info("The Lord of the Rings Mod is loaded.");
+	}
+}
+```
 
 ## JavaDoc
 JavaDoc should be wrapped just like code. Try to wrap at 80-100 characters, never have a line longer than 120 characters.
@@ -199,10 +252,6 @@ Would another class be imported from the module `me.anedhel.lotr.block`, it coul
 ## Arrangement
 Always keep, getter and setter methods together.
 Override-methods should be kept together as well and also be ordered by name.
-
-```java
-//ToDo: Example for the Arrangement of those
-```
 
 # Naming
 
