@@ -153,6 +153,7 @@ To activate the automatic reformatting upon commiting, open the commit window an
 
 ## Tabs and Indents
 Tabs are used to indent, with a Tab-size of 4 spaces. Top level class members are indented, empty lines are not indented at all.
+Code Comments and JavaDoc are indented just as the code.
 
 ## Spaces
 For better readability of the code, spaces should be placed properly.
@@ -167,7 +168,27 @@ Before `,` or `;` we never use spaces, but always after. The exception is the en
 When using type-casts or type arguments, we follow the closing `>` with a space.
 
 ## Wrapping and Braces
+To prevent the need of scrolling the code horizontally, a limit of line length is set at 120 characters. Try wrapping the lines at 80-100 characters if possible, 120 is a hard wrap. For this the Code Style has visual guides enabled.
+Atop of that, there always is only one expression per line and variables are not declared together.
+```java
+//Don´t do this
+int i, j, k;
 
+//Do this
+int i;
+int j;
+int k;
+```
+Simple blocks, methods, lambdas and classes also don´t go into one line. The exception for this is an empty block, which should be avoided.
+Don´t add any unnecessary line breaks in the code.
+```java
+//Do this
+int i = 0;
+
+//Don´t do this
+int
+    i = 0;
+```
 
 ## Blank Lines
 To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
