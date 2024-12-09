@@ -190,6 +190,15 @@ int
     i = 0;
 ```
 
+In general, braces are always opened at the end of the line, never in a new line.
+The class header is not to be wrapped unless it contains keywords like, `extends`, `implements` or `permits` and exceeds 100 characters. In such a case always wrap the keywords.
+```java
+public class ExampleLongClass extends ExampleSuperClass
+    implements ExampleInterface {
+    //Some code here
+}
+```
+
 ## Blank Lines
 To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
 When using blank lines to separate the code, always use one blank line, never more.
