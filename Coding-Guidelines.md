@@ -199,6 +199,18 @@ public class ExampleLongClass extends ExampleSuperClass
 }
 ```
 
+When grouping assignments of variables, do not align them within the group.
+```java
+//How it should be
+int i = 0;
+int longerI = 0;
+
+//How it shouldn´t be
+int i       = 0;
+int longerI = 0;
+```
+Atop of that, assignment statements are not wrapped at all. If it exceeds the 120 characters you should reconsider the statement.
+
 ## Blank Lines
 To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
 When using blank lines to separate the code, always use one blank line, never more.
