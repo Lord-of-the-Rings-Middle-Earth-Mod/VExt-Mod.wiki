@@ -211,6 +211,13 @@ int longerI = 0;
 ```
 Atop of that, assignment statements are not wrapped at all. If it exceeds the 120 characters you should reconsider the statement.
 
+### How to wrap when to long
+A `throws` list is wrapped if it is to long, the keyword `throws`should be at the start of the first wrapped line.
+When using try with resources, the `resources` keyword and list is wrapped if the list if to long. Please align the wrapped lines with the first one.
+
+The parameters of a declaration, as well as the arguments of a call, should be wrapped if they are to long. If you use chained method calls, and they are to long for one line, wrap them into new lines, but the first call is never wrapped. In the before mentioned cases, always align the wrapped lines with the first one properly.
+Text Blocks are also wrapped if they are to long, but not aligned.
+
 ## Blank Lines
 To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
 When using blank lines to separate the code, always use one blank line, never more.
