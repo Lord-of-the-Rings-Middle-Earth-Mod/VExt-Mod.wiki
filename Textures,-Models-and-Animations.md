@@ -1,6 +1,4 @@
-# Used Textures, Models and Animations
-
-## Textures
+# Textures
 | Texture | Type | Thanks To |
 | --- | --- | --- |
 | andesite_brick | Block | Ano_Jedt |
@@ -109,7 +107,7 @@
 | bronze_layer_1 | armor | Ano_Jedt |
 | bronze_layer_2 | armor | Ano_Jedt |
 
-## Models
+# Models
 | Models | Type | Thanks To |
 | --- | --- | --- |
 | beetroot_crate | Block |  |
@@ -121,7 +119,7 @@
 | | | |
 | HobbitModel | Mob | Bakbar |
 
-## Animations
+# Animations
 | Animation | Mob | Thanks To |
 | --- | --- | --- |
 | Walking | Hobbit | Bakbar |
