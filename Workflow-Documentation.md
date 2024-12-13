@@ -61,8 +61,33 @@ During the voting phase, the maintainers will decide whether a full community-vo
 
 Topics that have been controversial during the discussion already or are broad/large suggestions, will be decided with community votes, while smaller scale topics will be decided by contributors. Should community or contributor votes not yield clear or good results, maintainers will be holding a "tie-breaker" vote. In rare cases, decisions will be made by maintainers only.
 
+The voting options will always be:
+1. I like it as it is
+2. Looks good, but some minor adjustments could be made (List provided in the suggestion post)
+3. Should get some major adjustments or should be overhauled (List provided in the suggestion post)
+4. I don´t want the feature at all
+
 At the end of the voting, the result of the vote will be posted in the suggestion-post alongside a status update.
 
-## Final decision
-Once voting is done, the maintainers will create a draft for the implementation. When it is finalized, the draft will be posted in the suggestion-thread for another community feedback. This is the last chance to make small changes (fine tuning) and raise objections (if someone fears that the implementation could cause problems).
-If there are no major problems, the draft will be added to the roadmap and a GitHub Issue will be created for the Backlog.
+## Vote evaluation
+Once the vote is closed, the result will be evaluated by the maintainers.
+In the case of a unambiguous result for one of the 4 options the next step will be:
+1. Feature will be planned as it is and an issue created, unless a veto is called
+2. The minor adjustments will be made to the draft, the draft will than reposted for a chance to veto it (Usually a week time is given for that)
+3. The draft is overhalled and when done, a new vote is started (process is basically reset to before the voting)
+4. The suggestion in it´s core is denied completely and no new draft will be made.
+
+Reasons for a veto could be:
+- Fear of bugs or problematic implementation
+- The minor changes requested where not interpreted accuratly
+- Fear of copyright issues/copying another mod to closely
+
+In cases of the vote not being unambiguous, but one of the 4 options is having the most votes we do the following:
+1. We look at suggested minor changes, and add them to the draft. Than post the updated draft and give chances for vetos
+2. If the 2nd closest is the first option, we continue as usual, if the second closest option is the third option, we look at the major changes suggested and consider which may not be as major and integrate them in the draft. We repost the updated draft and give an extended veto time (usually double the normal veto time)
+3. If the 2nd closest option is option 4, we make a tie breaker vote on discord where we ask if the feature is wanted in general. If the 2nd closest vote is option 1 or 2, we continue as usual.
+4. We make a tie breaker vote on discord where we ask if the feature is wanted in general.
+
+If a tie breaker vote was helt and failed, the suggestion will be denied and no further draft will be made. Otherwise a new draft will be made with the suggested changes and a new vote will be held.
+
+Once a suggestion has passed the veto time with no veto being called, an issue will be created for the backlog and the feature will be noted in the Roadmap, either as planned feature or as part of the roadmap itself.
