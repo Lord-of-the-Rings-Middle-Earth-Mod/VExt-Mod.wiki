@@ -109,6 +109,8 @@ Those groups should than be ordered alphabetical, with variations of the same bl
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
 # Code Conventions
+ - avoid empty bodies, add the reason as a comment within the body
+ - avoid multicatches, add the reason as a comment within the body of the multicatch
 
 # Style Guide
 | **Content**                                                                               |
@@ -122,7 +124,14 @@ This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and C
 | [Blank Lines](#blank-lines)                                                               |
 | [JavaDoc](#javadoc)                                                                       |
 | [Imports](#imports)                                                                       |
-| [Arrangement](#arrangement)                                                             |
+| [Arrangement](#arrangement)                                                               |
+| [JSON Files](#json-files)                                                                 |
+| [Markdown Files](#markdown-files)                                                         |
+| [YAML Files](#yaml-files)                                                                 |
+| [XML Files](#xml-files)                                                                   |
+| [Properties Files](#properties-files)                                                         |
+| [Editor Config Files](#editor-config-files)                                               |
+| [Other Files](#other-files)                                                               |
 ## Code Styles
 The following formatting guidelines are defined within a Code Style, you can get the Code Style [here](https://drive.google.com/drive/folders/1FFI7ZD5DACWr8cusinWP7l2shXoYIYsO?usp=sharing) as XML for IntelliJ or Eclipse, as well as editor-config file.
 It is advised to use those XMLs, as it makes following the Style Guide a lot easier. If you do not want to use the XMLs you need to follow the Style Guide **manually**, as pull requests that don´t follow our Style Guide will be rejected.
@@ -361,6 +370,75 @@ Would another class be imported from the module `me.anedhel.lotr.block`, it coul
 ## Arrangement
 Always keep, getter and setter methods together.
 Override-methods should be kept together as well and also be ordered by name.
+
+## Json Files
+### Tabs and Indents
+We use tabs to indent, with a tabsize of 4.
+Empty lines have no indents.
+
+### Spaces
+No spaces within braces or brackets. After `,` and `;` should be a space, but never before.
+
+### Blank Lines
+A json File should have no blank lines in the code.
+
+### Wrapping
+We use the usual hard wrap at 120 characters for json-Files as well. Try wrappibng at 80-100 characters if possible.
+Arrays and Objects are always wrapped, but don´t align them.
+
+## Markdown Files
+### Tabs and Indents
+Use Tabs for Indentation, with a tabsize of 4 characters. Empty Lines should never be indented.
+
+### Blank Lines
+In order to structure the markdown files, always have blank lines around the header and block elements. 
+Separate Paragraphes with blank lines as well.
+
+### Spaces
+Spaces should always be present between words. The header, blockquote and list markers are followed by a space.
+
+### Wrapping
+As with most file types, we enforce a hard wrap at 120 characters. Best try to wrap the line at 80-100 characters.
+Long Texts and text inside block quotes should also be wrapped.
+
+## YAML Files
+### Tabs and Indents
+In yaml-files the indent size is 2 instead of 4 and spaces are used instead of tabs.
+Sequence values should always be indented.
+
+### Spaces
+Within braces and brackets should be no spaces used. There are also no spaces before `:`.
+
+### Wrapping
+Try wrapping at 80-100 characters, at 120 characters we enforce a hard wrap.
+Values in maps should not be aligned and sequence values should always be on a new line.
+
+## XML Files
+### Tabs and Indents
+In xml-files we use tabs to indent, with a tabsize of 4
+Within an xml-document should be no empty lines at all.
+
+### Wrapping and Spaces
+We enforce a hard wrap at 120 characters, try wrapping at 80-100 characters.
+If attributes are to long, wrap them and align the wrapped lines with the first one.
+Text should also be wrapped accordingly.
+
+Around `=` should always be spaces.
+
+## Properties Files
+In properties files, don´t align properties in columns. Group properties by using blank lines to separate them.
+Insert spaces around the key-value delimiter `=`.
+
+## Editor Config Files
+### Spaces
+In Editor Config Files, use spaces around the seperator and `&` and after `,`, but not before.
+
+### Wrapping
+Try wrapping at the usual 80-100 characters, at 120 characters there is a hard wrap.
+Don´t align group declarations.
+
+## Other Files
+In any other file, stick to using tabs to indent, with a tabsize of 4.
 
 # Naming
 
