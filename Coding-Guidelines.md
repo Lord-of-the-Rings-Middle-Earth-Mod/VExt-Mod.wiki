@@ -5,6 +5,7 @@ This document defines the coding guidelines for the source files of the Lord of 
 |:------------------------------------------------------------------|
 | [Introduction](#introduction)                                     |
 | [Source File Basics](#source-file-basics)                         |
+| [Code Conventions](#code-conventions)                             |
 | [Style Guide](#style-guide)                                       |
 | [Naming](#naming)                                                 |
 | [Comments and Documentation](#comments-and-documentation)         |
@@ -106,6 +107,8 @@ In general following order should be used:
 Within those sections of translations they should be grouped by vanilla additions and mod things. 
 Those groups should than be ordered alphabetical, with variations of the same block being group together.
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
+
+# Code Conventions
 
 # Style Guide
 | **Content**                                                                               |
