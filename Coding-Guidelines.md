@@ -155,6 +155,8 @@ To activate the automatic reformatting upon commiting, open the commit window an
 Tabs are used to indent, with a Tab-size of 4 spaces. Top level class members are indented, empty lines are not indented at all.
 Code Comments and JavaDoc are indented just as the code.
 
+When using switch-case, the case branches are always indented and each case is on it´s own line.
+
 ## Spaces
 For better readability of the code, spaces should be placed properly.
 When using a binary operator, always surround it with spaces `a + b = c`, while unary operators don´t have spaces `a++`. The ternary operator is handled the same way as the binary operators `a > b ? a : b`. The Lambda-arrow is considered a binary operator, same with the colon in foreach `for(int a : X)` and type bounds. When referring to a method by the double colon, don´t surround it with spaces `this::method`.
@@ -179,7 +181,6 @@ int i;
 int j;
 int k;
 ```
-Simple blocks, methods, lambdas and classes also don´t go into one line. The exception for this is an empty block, which should be avoided.
 Don´t add any unnecessary line breaks in the code.
 ```java
 //Do this
@@ -189,13 +190,52 @@ int i = 0;
 int
     i = 0;
 ```
-
+Simple blocks, methods, lambdas and classes don´t go into one line. The exception for this is an empty block, which should be avoided.
 In general, braces are always opened at the end of the line, never in a new line.
-The class header is not to be wrapped unless it contains keywords like, `extends`, `implements` or `permits` and exceeds 100 characters. In such a case always wrap the keywords.
+
+`if`, `for`, `while` and `do...while` statements always have braces, even if the content of the block would fit in a single line.
+Instead of using `else{ if(...) {...}}` use `else if() {...}`.
+The keywords `else`, `else if`, `while`, `catch`and `finally`should be placed on the same line as the `}` with a space between.
 ```java
-public class ExampleLongClass extends ExampleSuperClass
+if (thisIsTrue) {
+    for (int i = 0; i <= 10; i++) {
+        //One Line Code
+    }
+} else if (somethingElseIsTrue) {
+    do {
+        //something to do
+    } while(aConditionIsMet)
+} else { 
+    try {
+        //try something
+    } catch (AnyException e) {
+        //Handle the Exception
+    } finally {
+        if (this.isOpen) {
+            this.close();
+        }
+    }
+}
+```
+
+The class header is not to be wrapped unless it contains keywords like, `extends`, `implements` or `permits` and exceeds 100 characters. In such a case always wrap the keywords.
+Annotations to classes and methods as well as variables and enums, should each be on a seperate line.
+```java
+@AnnotationOne
+@AnnotationTwo
+public class ExampleLongClass extends ExampleSuperClass 
     implements ExampleInterface {
-    //Some code here
+    
+    @NotNull
+    @VarAnnotationOne
+    String variable = "Test";
+    int number = 0;
+
+    @NotNull
+    @Override
+    public String toString() {
+        //Code goes here
+    }
 }
 ```
 
@@ -211,15 +251,29 @@ int longerI = 0;
 ```
 Atop of that, assignment statements are not wrapped at all. If it exceeds the 120 characters you should reconsider the statement.
 
+Enum Constants are always on separate lines.
+```java
+public enum ExampleEnum {
+    CONSTANTONE,
+    CONSTANTTWO;
+}
+```
+
 ### How to wrap long lines
 A `throws` list is wrapped if it is to long, the keyword `throws`should be at the start of the first wrapped line.
 When using try with resources, the `resources` keyword and list is wrapped if the list if to long. Please align the wrapped lines with the first one.
 
 The parameters of a declaration, as well as the arguments of a call, should be wrapped if they are to long. If you use chained method calls, and they are to long for one line, wrap them into new lines, but the first call is never wrapped. In the before mentioned cases, always align the wrapped lines with the first one properly.
 Text Blocks are also wrapped if they are to long, but not aligned.
+The Annotations to parameters should always be in the same line as the parameter they point to.
 
 Binary and ternary statements are wrapped if they are to long, when wrapping those the operator starts the new line. Assert statements are also wrapped if to long, with the `:` operator starting the new line.
 Should a `switch` statement be to long to fit within one line, wrap the statement accordingly. `if`, `while` and `for` statements are wrapped alike. The wrapped statements should be aligned with the first line.
+
+Record components and destruction patterns, are wrapped if to long. If wrapped the next line is not aligned with the first one.
+
+
+When you have a multicatch, which should always be avoided, that is to long for one line, wrap it and align the next line with the first.
 
 ## Blank Lines
 To make the code a bit more organised and better to read, blank lines will be used to separate blocks properly.
