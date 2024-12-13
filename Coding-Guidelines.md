@@ -109,8 +109,9 @@ Those groups should than be ordered alphabetical, with variations of the same bl
 This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
 
 # Code Conventions
- - avoid empty bodies, add the reason as a comment within the body
- - avoid multicatches, add the reason as a comment within the body of the multicatch
+- avoid empty bodies, add the reason as a comment within the body
+- avoid multicatches, add the reason as a comment within the body of the multicatch
+- Use Minecraft and Fabric tags before implementing custom tags
 
 # Style Guide
 | **Content**                                                                               |
