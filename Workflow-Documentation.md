@@ -2,8 +2,11 @@ Following you will find a in depth description of all workflows used within this
 
 | Table of Contents                                                  |
 |:-------------------------------------------------------------------|
-| [Bug Report](#bug-report)                      |
-| [Suggestion](#suggestion)        |
+| [Bug Report](#bug-report)                                          |
+| [Suggestion](#suggestion)                                          |
+| [Issues](#issues)                                                  |
+| [Branching](#branching)                                            |
+| [Contributions](#contributions)                                    |
 
 # Bug Report
 ## Reporting the Bug
@@ -91,3 +94,33 @@ In cases of the vote not being unambiguous, but one of the 4 options is having t
 If a tie breaker vote was helt and failed, the suggestion will be denied and no further draft will be made. Otherwise a new draft will be made with the suggested changes and a new vote will be held.
 
 Once a suggestion has passed the veto time with no veto being called, an issue will be created for the backlog and the feature will be noted in the Roadmap, either as planned feature or as part of the roadmap itself.
+
+# Issues
+In order to track the process of development, we use GitHub Issues.
+An overview over all issues is provided by our [Issue Board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2). The Board offers different views for different needs.
+
+## Issue Tacker
+The Issue Tracker, tracks all issues, that are planned for a release, until they are released.
+Following Columns are present.
+
+| Column/Status | Description |
+| --- | --- |
+| To Do | Issues that are assigned to a milestone/release but not yet worked on. |
+| In Progress | Issues that are currently being worked on |
+| Review | Issues that are done and have a Pull Request waiting on being reviewed by a maintainer |
+| Testing | Issues that are already merged into dev and are waiting on testing (mainly animations and code) |
+| Done | Issues that are all tested and only wait on the release. |
+
+## Texture Overview
+
+## Bug Tracker
+
+## PR Overview
+
+## Release Overview
+
+## Backlog
+
+# Branching
+
+# Contributions
