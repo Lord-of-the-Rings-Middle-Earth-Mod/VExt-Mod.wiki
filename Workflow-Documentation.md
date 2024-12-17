@@ -9,6 +9,13 @@ Following you will find a in depth description of all workflows used within this
 | [Contributions](#contributions)                                    |
 
 # Bug Report
+| Workflow Order                                                     |
+|:-------------------------------------------------------------------|
+| [Reporting the Bug](#reporting-the-bug)                            |
+| [Planning a fix](#planning-a-fix)                                  |
+| [Priorities](#priorities)                                          |
+| [Bug Fixing](#bug-fixing)                                          |
+| [Release](#release)                                                |
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
 Please provide as much and as detailed information as you can.
@@ -18,7 +25,7 @@ For further information on how to report a bug check out https://www.chiark.gree
 ## Planning a fix
 Once we receive a bug-report the maintainers will turn the bug-report into an issue for the [bug-list](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/6).
 
-In order to allow a proper issue, the maintainer will gather as much information, if the information is not given in the bug-report, we might try to contact you (the reporter of the bug). If further Testing is required to figure out the scale of the bug, we might ask our Testing Contributors to test that as well.
+In order to create a good issue, the maintainers will gather as much information, if the information is not given in the bug-report, we might try to contact you (the reporter of the bug). If further Testing is required to figure out the scale of the bug, we might ask our Testing Contributors to test that as well.
 
 Once all information is gathered and the issue is created the bug can be fixed. If you wish to speed up the process and fix the bug yourself or already have an idea how to fix it, please note so in the bug-report field `Further Information`.
 
@@ -27,7 +34,7 @@ The bug will be prioritised into one of the following priorities: `Critical` `Hi
 
 Critical bugs are any and all bugs, that make the mod unplayable or render one of the major features unusable. Critical Bugs always have the highest priority and we try to release a hot-fix as soon as possible.
 
-Bugs with a High priority are bugs that vastly impact the players experience with the mod, but don´t render something completely unusable. While they don´t call for a hotfix, we strive to always fix those with the next release.
+Bugs with a High priority are bugs that vastly impact the players experience with the mod, but don´t render something completely unusable. While they don´t always call for a hotfix, we strive to fix those as quick as possible. If not with a hotfix, than definitly with the next release.
 
 A bug with medium priority is something, that while noticeable doesn´t impact the players experience as much. They don´t block any release and have the same priority as the feature issues. This means they will be fixed whenever someone chooses to fix them.
 
@@ -38,10 +45,17 @@ As soon as the Issue is created and prioritised, it will be added to the project
 The bug-issue than needs to follow the same workflow as any development issue and pass a Code Review, as well as some Testing.
 
 ## Release
-Maintainers will release a hotfix for critical bugs, as soon as the bug-fix has passed the testing. Any other bugs will be released with the next planned release after they have been fixed, with the addition, that we will wait with releases for any high priority bugs.
+Maintainers will release a hotfix for critical bugs, as soon as the bug-fix has passed the testing. In some cases a hotfix can also be released for high proprity bugs. Any other bugs will be released with the next planned release after they have been fixed, with the addition, that we will wait with releases for any high priority bugs.
 Alongside the release we will note the bugfix in the changelog and release-notes, in both cases the initial bug-reporter will be mentioned as such.
 
 # Suggestion
+| Workflow Order                                                     |
+|:-------------------------------------------------------------------|
+| [Making a suggestion](#making-a-suggestion)                        |
+| [Open discussion](#open-discussion)                                |
+| [Voting](#voting)                                                  |
+| [Vote evaluation](#vote-evaluation)                                |
+
 ## Making a suggestion
 Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
 
@@ -62,7 +76,7 @@ Before anything regarding the voting is done, the Lead-Maintainers check whether
 
 During the voting phase, the maintainers will decide whether a full community-vote, a contributor vote or a maintainer vote will be hold regarding the suggestion. 
 
-Topics that have been controversial during the discussion already or are broad/large suggestions, will be decided with community votes, while smaller scale topics will be decided by contributors. Should community or contributor votes not yield clear or good results, maintainers will be holding a "tie-breaker" vote. In rare cases, decisions will be made by maintainers only.
+Topics that have been controversial during the discussion already or are broad/large suggestions, will be decided with community votes, while smaller scale topics will be decided by contributors. In rare cases, decisions will be made by maintainers only.
 
 The voting options will always be:
 1. I like it as it is
@@ -91,7 +105,7 @@ In cases of the vote not being unambiguous, but one of the 4 options is having t
 3. If the 2nd closest option is option 4, we make a tie breaker vote on discord where we ask if the feature is wanted in general. If the 2nd closest vote is option 1 or 2, we continue as usual.
 4. We make a tie breaker vote on discord where we ask if the feature is wanted in general.
 
-If a tie breaker vote was helt and failed, the suggestion will be denied and no further draft will be made. Otherwise a new draft will be made with the suggested changes and a new vote will be held.
+If a tie breaker vote was helt and failed, the suggestion will be denied and no further draft will be made. Otherwise a new draft will be made with the suggested changes and a new vote will be held. Should a tie-breaker vote be close, maintainers can decide wheter to repeat a tie-breaker vote among contributors or maintainers only.
 
 Once a suggestion has passed the veto time with no veto being called, an issue will be created for the backlog and the feature will be noted in the Roadmap, either as planned feature or as part of the roadmap itself.
 
