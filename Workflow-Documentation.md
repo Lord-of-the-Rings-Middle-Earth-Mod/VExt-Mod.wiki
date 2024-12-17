@@ -113,27 +113,36 @@ Once a suggestion has passed the veto time with no veto being called, an issue w
 In order to track the process of development, we use GitHub Issues.
 An overview over all issues is provided by our [Issue Board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2). The Board offers different views for different needs.
 
+Each issue always should have one status and move from status to status as the development workflow progresses.
+
+| Status | Description |
+| --- | --- |
+| Backlog | The issues not connected to any release/milestone. They have a lower priority than issues in ToDo. |
+| To Do | The issues here are planned for Releases and ordered by priority. |
+| In Progress | The issues here are currently worked on by someone. |
+| Review | Issues that are done and have a Pull Request waiting on being reviewed by a contributor. |
+| Testing | Issues that are already merged into dev and are waiting on testing (mainly animations and code). |
+| Done | Issues that are all tested and only wait on the release. |
+| Closed | Issues that are released. Issues are moved here by Maintainers when a release is completed. |
+
 ## Issue Tacker
 The Issue Tracker, tracks all issues, that are planned for a release, until they are released.
-Following Columns are present.
-
-| Column/Status | Description |
-| --- | --- |
-| To Do | Issues that are assigned to a milestone/release but not yet worked on. |
-| In Progress | Issues that are currently being worked on |
-| Review | Issues that are done and have a Pull Request waiting on being reviewed by a maintainer |
-| Testing | Issues that are already merged into dev and are waiting on testing (mainly animations and code) |
-| Done | Issues that are all tested and only wait on the release. |
 
 ## Texture Overview
+The Texture Overview lists all issues, where textures are still needed and groups them by status. The issues are ordered by priority within the list, with the highest priority issues being at the top. If an issue is listed as `In Progress`, that is refering to the development process and not that someone works on the texture already.
 
 ## Bug Tracker
+The Bug Tracker is a view, meant to track all bug issues. Each status has a corresponding tab on the left side, selecting one will filter the list to only show issues with that status.
 
 ## PR Overview
+The Pull Request Overview (short PR Overview) is a list of all issues, that are currently waiting on a Code Review by contributors or are currently reviewed by a contributor.
+The list is sorted by assignes, in order for the unassigned Pull Requests to be at the top.
 
 ## Release Overview
+The Release Overview provides the maintainers with a view, that helps plan the releases. The tabs on the left hand make it possible to filter for a milestone, which represent the releases. Than we have a per milestone view on the status of each issue, that helps figure out how much still needs to be done in order for the release to be published.
 
 ## Backlog
+The Backlog View is a list of all issues with the status backlog. Those issues aren´t planned for a specific release, but can be worked on normally.
 
 # Branching
 
