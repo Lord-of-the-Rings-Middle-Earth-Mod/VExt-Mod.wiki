@@ -7,6 +7,7 @@ Following you will find a in depth description of all workflows used within this
 | [Issues](#issues)                                                  |
 | [Branching](#branching)                                            |
 | [Contributions](#contributions)                                    |
+| [Releases](#releases)                                              |
 
 # Bug Report
 | Workflow Order                                                     |
@@ -200,3 +201,37 @@ In case of a hot-fix we use special hot-fix branches.
 A hot-fix-branch is always branched off from the minecraft versions master-branch and once a fix is implemented and tested, will be merged into master **and** develop.
 
 # Contributions
+Creating a mod requires more than just code, we need textures, models, sounds and translations as well and someone has to test if the mod works as intended. Since everyone usually works on their own terms, we have defined workflows, that we ask you to follow when contributing.
+
+| Workflows                         |
+|:----------------------------------|
+| [Translations](#translations)     |
+| [Art and Sounds](#art-and-sounds) |
+| [Testing](#testing)               |
+| [Code](#code)                     |
+| [Code Review](#code-review)       |
+
+## Translations
+If you are looking to help with translations, you can see a list of all translation files and their status as of the latest release [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Translation-files). If you are missing a language in general for the mod, feel free to translate it and submit it. Translations may be submitted on discord or on GitHub.
+
+When submitting on Discord follow these steps:
+1. Create a post on discord in the forums channel [Contributions](https://discord.com/channels/1237739289689985138/1283839182602768414)
+2. Post the translation file in the post
+3. Maintainers will upload the translation file to GitHub and close the forums post.
+
+When submitting on GitHub follow these steps:
+1. Create an Issue using the appropriate [template](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project).
+2. Create a branch from the Issue to upload the translation file to.
+3. Open a Pull Request, maintainers will check it and than merge and close the Pull Request.
+
+Keep in mind, that all translation files belong in the folder `src/main/resources/assets/lotr/lang/` and should follow the naming provided by [minecraft](https_//minecraft.wiki/w/Language).
+
+## Art and Sounds
+
+## Testing
+
+## Code
+
+## Code Review
+
+# Releases
