@@ -145,5 +145,58 @@ The Release Overview provides the maintainers with a view, that helps plan the r
 The Backlog View is a list of all issues with the status backlog. Those issues aren´t planned for a specific release, but can be worked on normally.
 
 # Branching
+We use a branching model based on [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), we use this branching strategy in order to be able to support multiple versions in terms of bug fixes, while its still understandable for the day to day usage for the normal user.
+Following branches can be found.
+
+| Branch Name |
+|:------------|
+| [Master-Branch](#master)   |
+| [Develop-Branch](#develop) |
+| [Feature-Branches](#feature-branch) |
+| [Release-Branches](#release-branch) |
+| [Hot-Fix-Branches](#hot-fix-branch) |
+
+## Master
+The master-branch will always contain the latest released version in the latest minecraft version we support. This branch is not to be touched by anybody except maintainers, that perform a release.
+
+Alongside the master branch we will have semi-master branches for the different minecraft versions, that we may support. Those will be following the naming convention of `mcVersion-master` so for minecraft version 1.21 we´d have the branch name of `1.21-master`.
+
+## Develop
+The develop-branch is the base branch for our development. Any feature, release and task branch should be originated from here and except for the release branch should also be merged back into this branch.
+
+## Feature Branch
+While the master- and develop-branch have a limitless lifetime, feature-branches are meant to be short lived.
+When starting the development on a given Issue, the first thing the developer should do is create a feature-branch with the develop-branch as the origin.
+For feature branches we use the naming convention `feature/issueNumber-description`. This allows us to always connect a branch to an issue, should the developer have forgotten that.
+
+There are some cases where special feature-branches are to be used.
+
+### Bug Branch
+When fixing bugs, we don´t use the naming convention of the standard feature branch, but rather `bug-fix/issueNumber-description`.
+
+### Update Branch
+When updating the minecraft version, we use a special update-branch instead of a normal feature-branch. Those should be following the naming convention `update/issueNumber-description`.
+
+### Task Branch
+Another special feature branch is the task-branch. A task-branch is for several cases:
+- Adding/Changing translation files
+- Changing Textures
+- Research
+- changes to the documentation files (ReadMe, Contributing, etc.)
+
+If a task-branch should be used for an issue, the issue will be labeled with `documentation` or `task` and a note will be made. If you make changes without an Issue, like changing textures that have been submitted on discord, or adding translation files submitted on discord, a task branch is also to be used.
+
+If an issues is present for the branch, the naming convention is `task/issueNumber-description`, otherwise it´s `task/description`.
+
+## Release Branch
+Release-branches will be created and attended to by maintainers only.
+It´s always branched of develop and is used to make the last changes to the meta-data, like the version number. Final test will happen with the state of the release-branch before release and once the release day comes, the branch will be merged into master, should it be the latest minecraft version.
+
+To avoid duplicate development, but allowing to support multiple minecraft versions, release-branches will also be where we "downgrade" the code to older minecraft versions if necessary.
+
+## Hot-Fix Branch
+Critical Bugs as well as some high priority bugs call for a hot-fix. Maintainers will always note it within the bug-issue, if a hot-fix is required. Maintainers will always accompany each and every hot-fix.
+In case of a hot-fix we use special hot-fix branches.
+A hot-fix-branch is always branched off from the minecraft versions master-branch and once a fix is implemented and tested, will be merged into master **and** develop.
 
 # Contributions
