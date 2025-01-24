@@ -212,19 +212,24 @@ Creating a mod requires more than just code, we need textures, models, sounds an
 | [Code Review](#code-review)       |
 
 ## Translations
-If you are looking to help with translations, you can see a list of all translation files and their status as of the latest release [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Translation-files). If you are missing a language in general for the mod, feel free to translate it and submit it. Translations may be submitted on discord or on GitHub.
+If you are looking to help with translations, you can see a list of all translation files and their status as of the latest release [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Translation-files). If you find mistakes within the translations, feel free to correct them within the defined workflows.
+If you are missing a language in general for the mod, feel free to translate it and submit it. Translations may be submitted via Crowdin or alternatively via discord if you do not want to set up an Account. However Crowdin is the prefered way and makes it a lot more accessible as well.
 
-When submitting on Discord follow these steps:
-1. Create a post on discord in the forums channel [Contributions](https://discord.com/channels/1237739289689985138/1283839182602768414)
-2. Post the translation file in the post
-3. Maintainers will upload the translation file to GitHub and close the forums post.
+To submit translations on Crowdin, follow these steps:
+1. Go to the [Crowdin project](https://crowdin.com/project/lord-of-the-rings-middle-earth/invite?h=d7513f403ba71903daccdf079c7e59722327341).
+2. Select a language, that needs translation/correction and you are capable of translating and go to translate.
+3. Translate as many words as you can/want to and hit save.
+4. Once saved, a proofreader will check your translations and approve them, if they are good.
 
-When submitting on GitHub follow these steps:
-1. Create an Issue using the appropriate [template](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project).
-2. Create a branch from the Issue to upload the translation file to.
-3. Open a Pull Request, maintainers will check it and than merge and close the Pull Request.
+Once approved and Crowdin synchronised with the GitHub Repository, a PR will be created with the given translations and a Contributor will check it and approve it. Congratulations, your translations are now being used.
 
-Keep in mind, that all translation files belong in the folder `src/main/resources/assets/lotr/lang/` and should follow the naming provided by [minecraft](https_//minecraft.wiki/w/Language).
+If you don´t want to set up a Crowdin Account follow those steps:
+1. Download the translation file of the language you want to translate/correct [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/tree/develop/src/main/resources/assets/lotr/lang). Make sure it´s from the develop branch.
+2. Translate/correct as many words you can/want to.
+3. Create a post in [contributions](https://discord.com/channels/1237739289689985138/1283839182602768414) with the translation tag.
+4. A proofreader will check your translations and approve them, if they are good.
+
+Once translations on discord have been approved, a Contributor will upload them to the GitHub Repository and create a Pull Request that needs to be approved. Once approved your translations will be used in the mod.
 
 ## Art and Sounds
 
