@@ -213,7 +213,7 @@ Creating a mod requires more than just code, we need textures, models, sounds an
 
 ## Translations
 If you are looking to help with translations, you can see a list of all translation files and their status as of the latest release [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Translation-files). If you find mistakes within the translations, feel free to correct them within the defined workflows.
-If you are missing a language in general for the mod, feel free to translate it and submit it. Translations may be submitted via Crowdin or alternatively via discord if you do not want to set up an Account. However Crowdin is the prefered way and makes it a lot more accessible as well.
+If you are missing a language in general for the mod, please contact the maintainers or make a request on Crowdin to add the language. Translations may be submitted via Crowdin or alternatively via discord if you do not want to set up an Account. However Crowdin is the prefered way and makes it a lot more accessible as well.
 
 To submit translations on Crowdin, follow these steps:
 1. Go to the [Crowdin project](https://crowdin.com/project/lord-of-the-rings-middle-earth/invite?h=d7513f403ba71903daccdf079c7e59722327341).
@@ -221,7 +221,7 @@ To submit translations on Crowdin, follow these steps:
 3. Translate as many words as you can/want to and hit save.
 4. Once saved, a proofreader will check your translations and approve them, if they are good.
 
-Once approved and Crowdin synchronised with the GitHub Repository, a PR will be created with the given translations and a Contributor will check it and approve it. Congratulations, your translations are now being used.
+Once approved and Crowdin synchronised with the GitHub Repository, a PR will be created with the given translations and a Contributor will check it and approve it. Once the translations is in the develop branch, maintainers will add your name to the list of people working on the language.
 
 If you don´t want to set up a Crowdin Account follow those steps:
 1. Download the translation file of the language you want to translate/correct [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/tree/develop/src/main/resources/assets/lotr/lang). Make sure it´s from the develop branch.
@@ -229,11 +229,36 @@ If you don´t want to set up a Crowdin Account follow those steps:
 3. Create a post in [contributions](https://discord.com/channels/1237739289689985138/1283839182602768414) with the translation tag.
 4. A proofreader will check your translations and approve them, if they are good.
 
-Once translations on discord have been approved, a Contributor will upload them to the GitHub Repository and create a Pull Request that needs to be approved. Once approved your translations will be used in the mod.
+Once translations on discord have been approved, a Contributor will upload them to the GitHub Repository and create a Pull Request that needs to be approved. Once the translations is in the develop branch, maintainers will add your name to the list of people working on the language.
 
 ## Art and Sounds
+As we want to give credit where we can, we try to keep a list of all content created for the mod and the creator of the content. Therefor, once your content is merged into develop, an entry will be made in the [art and sound list](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Textures,-Models,-Animations-and-Sounds), with you as the creator.
+
+### Textures, Models and Sounds
+If you are interested in helping with Textures, Models or Sounds you can find an overview of what is needed [here](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/8). Within the view, you are able to filter for the labels *needs texture*, *needs models* and *needs sounds* to just see those interesting for you. Issues with the status *Waiting* have priority over those with the status *In Progress*, issues with the status *To Do* or *Backlog* have the lowest priority.
+If you want to suggest a texture, model or sound to replace an existing one, feel free to submit it, however there is no guarantee the suggestion will be used.
+
+You can submit textures on discord or as commit directly into the GitHub Repository.
+When submitting directly into the GitHub Repository follow these steps:
+1. Go into the branch connected to the issue, if there does not exist one create one with the format *feature/issueNumber-description* and link it to the issue.
+2. Upload the texture/model/sound to GitHub at it´s correct location (if you don´t know where to put it, either ask or submit the content over discord instead).
+3. Once your changes have been committed, the issue will continue it´s normal workflow.
+
+If you submit a texture on discord, following steps are to be followed:
+1. Search for a post in [contributions](https://discord.com/channels/1237739289689985138/1283839182602768414) with the name *IssueNumber-description*, if none exists create one. Apply the tag for texture, model or sound depending on what you want to submit, if not applied already.
+2. Upload your content into the post.
+3. When the issue is being worked on, your content will be uploaded to GitHub as well.
+
+### Animations
+If you are interested in helping with Animations the process is generally the same as above, if you submit on discord. However to submit via GitHub following steps should be taken:
+1. If there is a branch for the Issue, create a new branch from that branch with the name *task/issueNumber-animation* and link it to the issue. If no branch exists for the issue yet, create a branch from develop with the same naming as you would otherwise.
+2. Upload everything that you have for the animation at it´s proper location (If you don´t know the proper location, consider submitting it via discord, or contact a developer).
+3. Commit your changes and the developer working on the issue will merge your branch into his as soon as he is ready to do so.
 
 ## Testing
+If you are interested in helping with testing the mod, you need to have set up fabric already. You can find a tutorial on how to set up fabric in the [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/master/README.md#how-to-install-the-mod-on-your-pc).
+
+You can find all issue that need testing on the [project board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/1) in the column *Testing*. When you start testing please assign yourself to the issue (if you don´t have GitHub, ask a Contributor to assign himself in your name). The issue should contain a *.jar*-file, which you need to place in your mod folder in order to test the issue.
 
 ## Code
 
