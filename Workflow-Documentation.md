@@ -260,6 +260,12 @@ If you are interested in helping with testing the mod, you need to have set up f
 
 You can find all issue that need testing on the [project board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/1) in the column *Testing*. When you start testing please assign yourself to the issue (if you don´t have GitHub, ask a Contributor to assign himself in your name). The issue should contain a *.jar*-file, which you need to place in your mod folder in order to test the issue.
 
+While testing check for overall functionality and make sure to test everything that has been changed by the addition.
+When testing a bug-issue be sure to follow the steps listed to recreate the bug, otherwise make sure the acceptance criteria listed in the issue are met.
+If you are unsure how to test the issue, the developer should have left a description of his developer tests as comment to the issue, that you can follow.
+
+When done testing, post a short text describing, what you tested and how, so the tests are well documented.
+
 ## Code
 
 ## Code Review
