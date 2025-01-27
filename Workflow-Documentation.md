@@ -280,6 +280,22 @@ After the test has been documented in the issue, you´ll take following actions 
   - Notify the developer of the issue about the failed test
 
 ## Code
+When you wish to contribute code, make sure you have an IDE set up properly. We provide a tutorial on how to set up [IntelliJ IDEA](), if you are using a different IDE and can provide a tutorial on how to set it up contact the maintainers.
+
+Before you dive into coding, make sure you have read and understand our [Coding Guidelines](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Coding-Guidelines) as they are required for a Pull Request to be approved. 
+
+Once you have set up your IDE and read the Coding Guidelines, you are good to pick yourself an Issue from our [Issue Board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2).
+If you are new to the project feel free to pick a [good first issue](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) instead, they are a good way to get to know the project, code and our workflows.
+If you think there is some feature that could be added or some code that could be improved, make a [suggestion](#suggestion) or contact the maintainers and don´t just make the changes out of the blue.
+
+Never hesitate to ask questions, if you have some. You can do so on our [discord]() or in a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/q-a).
+
+We ask you to follow the following workflow when making a code contribution:
+1. Pick an Issue to work on, move it into the *In Progress*-Column on the Issue Board and assign yourself.
+2. Create a branch following our [branch system](#branching).
+3. Work on the code within that branch
+4. Once you are done coding, test your changes from the IDE (A tutorial how to do that can be found [here]()).
+5.
 
 ## Code Review
 
