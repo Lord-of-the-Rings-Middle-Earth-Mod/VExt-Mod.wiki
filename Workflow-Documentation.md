@@ -265,6 +265,19 @@ When testing a bug-issue be sure to follow the steps listed to recreate the bug,
 If you are unsure how to test the issue, the developer should have left a description of his developer tests as comment to the issue, that you can follow.
 
 When done testing, post a short text describing, what you tested and how, so the tests are well documented.
+After the test has been documented in the issue, you´ll take following actions depending on the test results:
+- Test of the issue was successfull and no unexpected behaviour was noticed:
+  - Move the issue from the *Testing*-column into the *Done*-column
+- Test of the issue was successfull but you noticed some unexpected behaviour:
+  - Move the issue into the *Waiting*-column
+  - Notify the maintainers about your findings, they will decide further steps
+- Test of the issue failed and no unexpected behaviour was noticed:
+  - Move the issue to the *To-Do*-column
+  - Notify the developer of the issue as well as the maintainers about the failed test.
+- Test of the issue failed and you noticed unexpected behaviour:
+  - Move the issue into the *To-Do*-column
+  - Notify the maintainers about the failed test and your other findings
+  - Notify the developer of the issue about the failed test
 
 ## Code
 
