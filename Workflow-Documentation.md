@@ -337,8 +337,13 @@ When a planned release, becomes the next release, all of it´s issues, that are 
 A release is ready for preparation, once no issue planned for the release is left in the *ToDo*-Column.
 
 Once a release is ready for preparation, a release-branch is created from the develop branch. All issues planned for that release that are not finished up to this point, need to be merged into develop and the release-branch. Within the release-branch the changelog is updated by maintainers, so that all changes noticeable to players and server owners are listed. 
-As soon as a date where all issues will be done can be estimated, maintainers will plan a release date for the release. Once a release date is decided, a discord event will be created, and an announcement will be posted on discord and in the [GitHub Discussions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/announcements). The release itselves will be streamed in [#code-together](https://discord.com/channels/1237739289689985138/1241273499516145665), which should be mentioned in event and announcements.
+As soon as a date where all issues will be done can be estimated, maintainers will plan a release date for the release and chose a responsible maintainer, who will be perfomring the release. Once a release date is decided, a discord event will be created, and an announcement will be posted on discord and in the [GitHub Discussions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/announcements). The release itself will be streamed in [#code-together](https://discord.com/channels/1237739289689985138/1241273499516145665), which should be mentioned in event and announcements.
 
 ### The release
+On the release day, the responsible maintainer will be present at the announced time in the voice-channel. The actions he will take while performing the release will be streamed for any interested people who wish to watch and follow the release. The maintainer has following responsibilities performing the release:
+- Increase the version of the Mod at the right places, following [Semantic Versioning](https://semver.org/)
+- Check the changelog for completeness, add missing entries.
+- Check the CONTRIBUTORS-file for completeness
+- Create a [Release](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/releases) on GitHub with the according Tag
 
 ## Hotfix
