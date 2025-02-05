@@ -7,7 +7,7 @@
 - [Texture Guidelines](Texture-Guidelines)
 
 ### Mod Resource Lists
-- [Art Overview](Textures,-Models-and-Animations)
+- [Art Overview](Textures, Models, Animations and Sounds)
 - [Translation Overview](Translation-files)
 
 ### Code Documentation
