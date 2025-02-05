@@ -15,5 +15,10 @@ Please keep in mind, that this is not a Wiki for the Mod, but the Open Source Pr
 
 Therefor this Wiki contains:
 - Workflow and Project Documentation
+  - Workflow Documentation
+  - Coding Guidelines
+  - Texture Guidelines
+- A List of all Mod Resources
+  - Art Overview
+  - Translation Overview
 - Code Documentation
-- A List of Textures, Models, Animations and Sounds
