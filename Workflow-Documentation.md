@@ -1,4 +1,4 @@
-Following you will find a in depth description of all workflows used within this open source project.
+Following you will find a in depth description of all workflows used within this open source project. The workflows are meant to make working together easier and organised, while allowing each and everyone to work on their own time. If you think a workflow can be imporved, or is a waste of efforts weighted against the advantages, don´t just avoid the workflow, but contact the maintainers or make a suggestion with the improvements. The workflows are not fixed for all time and can change if the workflow of everyone can be improved.
 
 | Table of Contents                                                  |
 |:-------------------------------------------------------------------|
@@ -341,9 +341,24 @@ As soon as a date where all issues will be done can be estimated, maintainers wi
 
 ### The release
 On the release day, the responsible maintainer will be present at the announced time in the voice-channel. The actions he will take while performing the release will be streamed for any interested people who wish to watch and follow the release. The maintainer has following responsibilities performing the release:
-- Increase the version of the Mod at the right places, following [Semantic Versioning](https://semver.org/)
-- Check the changelog for completeness, add missing entries.
-- Check the CONTRIBUTORS-file for completeness
-- Create a [Release](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/releases) on GitHub with the according Tag
+1. Increase the version of the Mod in the *gradle.properties*, following [Semantic Versioning](https://semver.org/)
+2. Check the changelog for completeness, add missing entries.
+3. Check the CONTRIBUTORS-file for completeness
+4. Merge the Release-Branch into the master branch.
+5. Create a [Release](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/releases) on GitHub with the according Tag
+6. Check if the .jar file has been build properly and added to the Release
+7. Smoketest the releases .jar-file
+8. Dokument the release process in the Release issue
+9. Close release-issue and milestone
+
+Once the above steps have all been performed, the release should be annonced on [discord](https://discord.com/channels/1237739289689985138/1241277621766197268) with tagging `@Release` and publishing the post, as well as an announcement in the [GitHub Discussions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions). 
+
+Lastely the Changelog on Discord should be updated using [discohook](https://discohook.org/) and the [changelog-template](To be created).
 
 ## Hotfix
+A Hotfix, opposed to a planned release is meant to be out quick. Therefor they won´t be streamed and have a lot less work associated.
+
+Once a hotfix worthy bug has been turned into an issue and that has been worked on and past the testiing, maintainers get to work.
+Within the branch of the hotfix the maintainer will check the changelog for the update and add the reporting person to the Contributors-file. The version will be increased in the *gradle.properties*-file following [Semantic Versioning](https://semver.org/).
+
+As soon as the necessary changes have been made within the hotfix branch it will be merged into the master-branch and a release created on GitHub with the proper tag. The generated .jar-file for the hotfix version will be tested for overall functionalities as well as the fixed bug before an announcement will be made and the public changelog will be updated as with a planned release.
