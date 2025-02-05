@@ -294,9 +294,29 @@ We ask you to follow the following workflow when making a code contribution:
 1. Pick an Issue to work on, move it into the *In Progress*-Column on the Issue Board and assign yourself.
 2. Create a branch following our [branch system](#branching).
 3. Work on the code within that branch
-4. Once you are done coding, test your changes from the IDE (A tutorial how to do that can be found [here]()).
-5.
+4. If all acceptence criteria (ACs) are met, or the bug is fixed, depending on the issue type you have, test your changes from the IDE (A tutorial how to do that can be found [here]()).
+5. Once you have tested your changes, note a rough description of what you have done as well has how you tested the changes in the issue and create a pull request (PR). Be sure to move the issue into the *Pull Request*-Column, but keep yourself as assigned.
+
+Contributors will check the pull request as described in (Code Review)[#Code_Review] and post the result as comment to the issue. Should changes be required. the issue will be moved back into *In Progress* with you as assigned person and you will be contacted.
+We would prefer, that you make the changes requested, but do understand that there might be cases where it may not be possible. In such cases please inform the maintainers, so they can ensure the issue is continued.
+Once a PR has been approved, you can merge the changes into the develop branch, a .jar file should be (automatically) created for testing and the issue will be moved into the *Testing*-Column. It may be, that the Reviewer has noted some suggestions for your code when approving the PR, it is your decision whether or not to follow these suggestions or not, but we ask you to at least concider them.
+
+Once in the *Testing*-Column, anyone can grab the issue and start testing it using the attached .jar file previously created. The issue will be tested as described in the section (Testing)[#Testing].
+Again, should changes be required again, we would prefer that you do those changes yourself. Should you not be able to make the required changes yourself, please inform the maintainers, so they can ensure that the issue can be finished.
 
 ## Code Review
+Code Reviews are done by Contributors and Maintainers only and lie in the section *Pull Request* on the issue tracker.
+
+When planning to check a Pull Request, you can pick one from the (PR Overview)[https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/3], where all Pull Requests without an assigned reviewer are listed. 
+Once you have selected one, put yourself as Reviewer and start checking the PR. Following Criteria should be met:
+- The [Coding Guidelines](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Coding-Guidelines) have been followed in all aspects (Comments, Naming, Style and Conventions).
+- The [Texture Guidelines](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Texture-Guidelines) have been followed.
+- Developer Test and Changes have been (roughly) documented in the issue.
+- The Code is comprehensable
+
+If in your opintion changes would be required, give the author feedback to his code and mark the PR with *Request Changes*. The author should be able to see what you wish to see changed based on the feedback.
+If, in your opinion, no changes are required, but some improvements to the code could be made, give the author feedback to the code and mark the PR with *Approved*. The author is to decide, whether or not he will make the changes suggested. The PR will be merged by the author.
+If no changes are required and you got no suggestions for improvements, you can mark the PR with *Approved*. If you found something in the code that could deserve a praise, don´t hesitat to give the author some feedback and praise for that.
 
 # Releases
+Releases are planned and followed through by maintainers only.
