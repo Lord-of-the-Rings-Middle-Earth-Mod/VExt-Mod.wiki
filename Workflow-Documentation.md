@@ -319,4 +319,26 @@ If, in your opinion, no changes are required, but some improvements to the code 
 If no changes are required and you got no suggestions for improvements, you can mark the PR with *Approved*. If you found something in the code that could deserve a praise, don´t hesitat to give the author some feedback and praise for that.
 
 # Releases
-Releases are planned and followed through by maintainers only.
+Releases are planned and followed through by maintainers only. The different Releases and how they are handled will be listed below.
+
+| Release Type |
+| ------------ |
+| [Planned Release](#planned-release) |
+| [Hotfix](#Hotfix) |
+
+## Planned Release
+### Planning the release
+Once we have planned the sice and scope of a release, a milestone will be created to capture the scope of the release.
+All Issue, that work towards said milestone/release will be linked to it. This will provide the maintainers with an overview, what still needs to be done until the release is ready to be released. An overview over all planned future releases is provided by our [Release Overview](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/4).
+
+When a planned release, becomes the next release, all of it´s issues, that are still in the backlog, will be moved into the *ToDo*-Column on the issue board. This way the *ToDo*-Column is filled with the most relevant issues at all times. The priority sorting within the column needs to be done manually by maintainers though.
+
+### Preparing the release
+A release is ready for preparation, once no issue planned for the release is left in the *ToDo*-Column.
+
+Once a release is ready for preparation, a release-branch is created from the develop branch. All issues planned for that release that are not finished up to this point, need to be merged into develop and the release-branch. Within the release-branch the changelog is updated by maintainers, so that all changes noticeable to players and server owners are listed. 
+As soon as a date where all issues will be done can be estimated, maintainers will plan a release date for the release. Once a release date is decided, a discord event will be created, and an announcement will be posted on discord and in the [GitHub Discussions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/announcements). The release itselves will be streamed in [#code-together](https://discord.com/channels/1237739289689985138/1241273499516145665), which should be mentioned in event and announcements.
+
+### The release
+
+## Hotfix
