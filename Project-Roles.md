@@ -38,7 +38,7 @@ On discord you will be added to the Contributors-Role gaining the following:
 - Access to the contributor-lounge with `#contributor-hob`, `#contributor-chat` and `#contributor-votes`
 
 On GitHub you will be added to the Contributors-Team gaining the following:
-- Permission to perform perform Code Reviews on Pull Requests
+- Permission to perform Code Reviews on Pull Requests
 
 ### Responsibilities of a Contributor
 For easy of communication, we would prefer Contributors to have their GitHub Account (If they have one) linked to their discord account.
