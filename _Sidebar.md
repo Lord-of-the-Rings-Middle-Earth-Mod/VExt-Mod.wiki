@@ -1,5 +1,9 @@
 # Navigation
+
+### General
 - [Home](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki)
+- [Getting started](Getting-Started)
+- [Project Roles](Project-Roles)
 
 ### Project Documentation
 - [Workflow Overview](Workflow-Documentation)
