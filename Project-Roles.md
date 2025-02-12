@@ -63,14 +63,12 @@ Within those applications we are looking for the following:
 - Behavior in the Community
 - Activity within the Community, especially within the chats
 
-### Advantages of being a moderator
-On discord you will be added to the Moderator-Role gaining the following:
-- 
-
 ### Responsibilities of a moderator
-
+Moderators have the important task of moderating the community. This means, resolving and deescalating conflicts, taking moderation actions if necessary.
 
 ## Maintainers
+Maintainers are responsible for the Release Management and turn bugreports and suggestions into issues following the workflows.
+
 The *LotR ME Mod* has the following Maintainers:
 - Ano_Jedt
 
@@ -79,12 +77,12 @@ Maintainers are chosen from the Contributors by the Lead-Maintainer.
 The selection is based on the performance of the Contributor and the need for Maintainers.
 Maintainers are to act as rolemodels for the community and therefor should have a clean Mod-record as well.
 
-### Advantages of being a maintainer
-On discord you will be added to the -Role gaining the following:
-- 
+If the Lead-Maintainer choses you, he will contact you and ask you if you wish to fill the position.
 
 ### Responsibilities of a maintainer
+Maintainers are responsible for releases, meaning they plan releases and perform them when the time comes. Maintainers also process bug-reports and suggestions, planning fixes and implementations for those.
 
+Maintainers should also be your first contact if you have questions regarding the roadmap and planned features, as they work them out with the Lead-Maintainer.
 
 ## Lead Maintainer
 The Lead Maintainer is responsible for the entire project of the *LotR ME Mod*, he makes final decisions and takes responsibility for those.
@@ -94,15 +92,6 @@ The *LotR ME Mod* has the following Lead-Maintainers:
 
 ### How to become a Lead-Maintainer
 Each project only has one Lead-Maintainer should a Lead-Maintainer step down, the remaining Maintainers will vote for a Maintainer to replace him.
-
-### Advantages of being a Lead Maintainer
-The Lead-Maintainer has full Administrative permissions for the Repository and only answers to the community-lead (Anedhel).
-
-On discord you will be added to the Lead-Maintainer-Role gaining the following:
-- Administration permissions
-
-On GithHub you will be added to the Lead-Maintainer-Team gaining the following:
-- Administration permissions for the repository
 
 ### Responsibilities of being a Lead Maintainer
 The Lead-Maintainer is responsible for the overall direction of the *LotR ME Mod* and assisting the Maintainers.
