@@ -1,1 +1,54 @@
-Project Roles...
+Within the Project, there are several roles defined, that each has their own permissions and responsibilities. 
+Those roles are: 
+
+- Contributor: Make regular contributions, show activity in general, can do code reviews
+- Moderator: Moderate the community, show activity and presence in chats
+- Maintainer: Maintain and organise the project, plan and execute releases, turn bug-reports and suggestions into issues, assist contributors
+- Lead-Maintainer: Decide overall direction of the mod, plan the roadmap, assist maintainers
+
+
+| Table of Contents |
+|:------------------|
+| [Contributors](#contributors) |
+| [Moderators](#moderators) |
+| [Maintainers](#maintainer) |
+| [Lead Maintainer](#lead-maintainer) |
+
+## Contributors
+A list of all Contributors can be found in the [CONTRIBUTING.md](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File.
+Contributors can be active in all areas of the Mod where we look for [contributions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/README.md#how-to-contribute), and are not limited to code contributions.
+
+### How to become a Contributor
+Contributors are not chosen by application, but by activity and contribution. When the Maintainers notice a high level of activity and contribution from a user, they will contact said user in order to start the acceptance process. In order to be accepted as Contributor maintainers will check the following:
+
+- Contribution frequency and Quality
+- Behavior in the Community
+- Understanding of Community philosophy and goals:
+- Motivation and experience
+- Understanding of the Processes
+
+In order to check the above points the maintainers will get in contact with the user and ask some questions.
+
+If all criteria are met to our satisfaction, the user will be granted triage access of the Contributor Role for 3 months. After the 3 months of triage access, the Maintainers will make a final decision based on the performance during the triage period.
+
+### Advantages of being a contributor
+When becoming a Contributor, your name will be add to the list of Contributors in the [Contributors](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File.
+
+On discord you will be added to the Contributors-Role gaining the following:
+- Access to the contributor-lounge with `#contributor-hob`, `#contributor-chat` and `#contributor-votes`
+
+On GitHub you will be added to the Contributors-Team gaining the following:
+- Permission to perform perform Code Reviews on Pull Requests
+
+### Responsibilities of a Contributor
+For easy of communication, we would prefer Contributors to have their GitHub Account (If they have one) linked to their discord account.
+
+Since we expect Contributors to be active members of the community and will remove the role from anyone we think inactive, we would like contributors to announce longer absences to maintainers and fellow contributors. A short "Hey guys, I won´t be around for the next 2 weeks." is good enough, we don´t need to know a reason.
+
+When you are a contributor, you are able to perform Code Reviews on Pull Requests. We ask you to look for pending Pull-Requests every now and than, so no Pull Request needs to wait longer than a few days.
+
+## Moderators
+
+## Maintainers
+
+## Lead Maintainer
