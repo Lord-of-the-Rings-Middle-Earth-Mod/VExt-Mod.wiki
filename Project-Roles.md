@@ -15,8 +15,11 @@ Those roles are:
 | [Lead Maintainer](#lead-maintainer) |
 
 ## Contributors
-A list of all Contributors can be found in the [CONTRIBUTING.md](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File.
 Contributors can be active in all areas of the Mod where we look for [contributions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/README.md#how-to-contribute), and are not limited to code contributions.
+
+The *LotR ME Mod* has the following Contributors:
+- Bakbar
+- Marja2000
 
 ### How to become a Contributor
 Contributors are not chosen by application, but by activity and contribution. When the Maintainers notice a high level of activity and contribution from a user, they will contact said user in order to start the acceptance process. In order to be accepted as Contributor maintainers will check the following:
@@ -48,9 +51,10 @@ Since we expect Contributors to be active members of the community and will remo
 When you are a contributor, you are able to perform Code Reviews on Pull Requests. We ask you to look for pending Pull-Requests every now and than, so no Pull Request needs to wait longer than a few days.
 
 ## Moderators
+Moderators are moderating the community on GitHub and Discord and will take moderation actions if necessary.
 The *LotR ME Mod* has the following Moderators:
 
-#### How to become a Moderator
+### How to become a Moderator
 When we are looking for new Moderators we will announce it on our discord and ask for applications.
 Within those applications we are looking for the following:
 - Motivation and experience
@@ -58,14 +62,38 @@ Within those applications we are looking for the following:
 - Behavior in the Community
 - Activity within the Community, especially within the chats
 
+### Advantages of being a moderator
+
+
+### Responsibilities of a moderator
+
+
 ## Maintainers
 The *LotR ME Mod* has the following Maintainers:
 - Ano_Jedt
 
+### How to become a Maintainer
 Maintainers are chosen from the Contributors by the Lead-Maintainers.
 The selection is based on the performance of the Contributor and the need for Maintainers.
 In order to become a maintainer a unanimously vote of all Lead-Maintainers is needed.
 
+### Advantages of being a maintainer
+
+
+### Responsibilities of a maintainer
+
+
 ## Lead Maintainer
+The Lead Maintainer is responsible for the entire project of the *LotR ME Mod*, he makes final decisions and takes responsibility for those.
+
 The *LotR ME Mod* has the following Lead-Maintainers:
 - Anedhel/Moritz (Lead Maintainer)
+
+### How to become a Lead-Maintainer
+
+
+### Advantages of being a Lead Maintainer
+
+
+### Responsibilities of being a Lead Maintainer
+
