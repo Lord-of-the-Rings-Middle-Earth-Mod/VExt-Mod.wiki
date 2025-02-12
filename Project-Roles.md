@@ -48,7 +48,24 @@ Since we expect Contributors to be active members of the community and will remo
 When you are a contributor, you are able to perform Code Reviews on Pull Requests. We ask you to look for pending Pull-Requests every now and than, so no Pull Request needs to wait longer than a few days.
 
 ## Moderators
+The *LotR ME Mod* has the following Moderators:
+
+#### How to become a Moderator
+When we are looking for new Moderators we will announce it on our discord and ask for applications.
+Within those applications we are looking for the following:
+- Motivation and experience
+- Understanding of Community philosophy and goals
+- Behavior in the Community
+- Activity within the Community, especially within the chats
 
 ## Maintainers
+The *LotR ME Mod* has the following Maintainers:
+- Ano_Jedt
+
+Maintainers are chosen from the Contributors by the Lead-Maintainers.
+The selection is based on the performance of the Contributor and the need for Maintainers.
+In order to become a maintainer a unanimously vote of all Lead-Maintainers is needed.
 
 ## Lead Maintainer
+The *LotR ME Mod* has the following Lead-Maintainers:
+- Anedhel/Moritz (Lead Maintainer)
