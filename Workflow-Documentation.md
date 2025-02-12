@@ -229,7 +229,7 @@ If you don´t want to set up a Crowdin Account follow those steps:
 3. Create a post in [contributions](https://discord.com/channels/1237739289689985138/1283839182602768414) with the translation tag.
 4. A proofreader will check your translations and approve them, if they are good.
 
-Once translations on discord have been approved, a Contributor will upload them to the GitHub Repository and create a Pull Request that needs to be approved. Once the translations is in the develop branch, maintainers will add your name to the list of people working on the language.
+Once translations on discord have been approved, a Contributor will upload them to the Crowdin Project for you and the rest will be done as usual. Once the translations is in the develop branch, maintainers will add your name to the list of people working on the language.
 
 ## Art and Sounds
 As we want to give credit where we can, we try to keep a list of all content created for the mod and the creator of the content. Therefor, once your content is merged into develop, an entry will be made in the [art and sound list](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Textures,-Models,-Animations-and-Sounds), with you as the creator.
