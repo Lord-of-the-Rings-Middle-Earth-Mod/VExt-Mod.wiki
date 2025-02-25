@@ -15,7 +15,8 @@ Those roles are:
 | [Lead Maintainer](#lead-maintainer) |
 
 ## Contributors
-Contributors can be active in all areas of the Mod where we look for [contributions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/README.md#how-to-contribute), and are not limited to code contributions.
+> [!Tip]
+> Contributors can be active in all areas of the Mod where we look for [contributions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/README.md#how-to-contribute), and are not limited to code contributions.
 
 The *LotR ME Mod* has the following Contributors:
 - Bakbar
