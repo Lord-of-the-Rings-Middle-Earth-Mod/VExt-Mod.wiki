@@ -10,6 +10,7 @@ In order to get started helping develop the mod, a few things need to be set up 
 
 ## Textures, Models and Animations
 *We will be updating this guide over time to be a proper step-by-step guide on how to get started but since blockbench has those guides already, the priority is not a urgent.*
+
 In order to create textures, models and animations for the minecraft it is usually advised to use [blockbench](https://www.blockbench.net/). You can download blockbench for windows, linux and macOS on the [Blockbench Download Page](https://www.blockbench.net/downloads). If you haven´t worked with blockbench yet, we advise reading the [wiki](https://www.blockbench.net/wiki/guides/blockbench-overview-tips/). 
 
 If you are looking for tutorials or other information on creating a model for minecraft java edition, the blockbench [quickstart-guide](https://www.blockbench.net/quickstart) is a good place to start. When working with blockbench, make sure to follow our [texture-guidelines](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Texture-Guidelines).
