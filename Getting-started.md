@@ -7,9 +7,10 @@ In order to get started helping develop the mod, a few things need to be set up 
 | [Development Enviroment](#development-enviroment) |
 
 ## Running the Mod
+*This guide is written on the premis, that you have fabric installed and running and you have run mods with fabric previously. We will be working on an extended guide, that will explain how to install fabric in the future, but since there are plentyful tutorials on you tube, the priority is low.*
 
 ## Textures, Models and Animations
-*We will be updating this guide over time to be a proper step-by-step guide on how to get started but since blockbench has those guides already, the priority is not a urgent.*
+*We will be updating this guide over time to be a proper step-by-step guide on how to get started but since blockbench has those guides already, the priority is low.*
 
 In order to create textures, models and animations for the minecraft it is usually advised to use [blockbench](https://www.blockbench.net/). You can download blockbench for windows, linux and macOS on the [Blockbench Download Page](https://www.blockbench.net/downloads). If you haven´t worked with blockbench yet, we advise reading the [wiki](https://www.blockbench.net/wiki/guides/blockbench-overview-tips/). 
 
@@ -21,3 +22,4 @@ If you require further assistance don´t hesitate to check out the [support-chan
 *Sadly we are not yet able to provide a proper guide on how to get started creating sounds. We will be adding a guide as soon as we can provide one.*
 
 ## Development Enviroment
+*This guide is meant to explain how you get the mod set up in IntelliJ, it´s based on you already having intelliJ and some average knowledge on how to work with IntelliJ. We are working on an extended guide, that doesn´t require any previous knowledge, but due to the plentyful tutorials on the internet we don´t see it as high priority task.*
