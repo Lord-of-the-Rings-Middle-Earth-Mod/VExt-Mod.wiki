@@ -38,7 +38,8 @@ After you have downloaded the server jar you can follow the following steps to i
 The above steps are only for a local server, if you use a server host, you need to follow their instructions on how to install fabric mods.
 
 ## Textures, Models and Animations
-*We will be updating this guide over time to be a proper step-by-step guide on how to get started but since blockbench has those guides already, the priority is low.*
+> [!Note]
+> We will be updating this guide over time to be a proper step-by-step guide on how to get started but since blockbench has those guides already, the priority is low.
 
 In order to create textures, models and animations for the minecraft it is usually advised to use [blockbench](https://www.blockbench.net/). You can download blockbench for windows, linux and macOS on the [Blockbench Download Page](https://www.blockbench.net/downloads). If you haven´t worked with blockbench yet, we advise reading the [wiki](https://www.blockbench.net/wiki/guides/blockbench-overview-tips/). 
 
@@ -47,7 +48,12 @@ If you are looking for tutorials or other information on creating a model for mi
 If you require further assistance don´t hesitate to check out the [support-channel](https://discord.com/channels/1237739289689985138/1283297154076639232) on our discord.
 
 ## Sounds
-*Sadly we are not yet able to provide a proper guide on how to get started creating sounds. We will be adding a guide as soon as we can provide one.*
+> [!Note]
+> Sadly we are not yet able to provide a proper guide on how to get started creating sounds. We will be adding a guide as soon as we can provide one.
 
 ## Development Enviroment
-*This guide is meant to explain how you get the mod set up in IntelliJ, it´s based on you already having intelliJ and some average knowledge on how to work with IntelliJ. We are working on an extended guide, that doesn´t require any previous knowledge, but due to the plentyful tutorials on the internet we don´t see it as high priority task.*
+> [!Note]
+> This guide is meant to explain how you get the mod set up in IntelliJ, it´s based on you already having intelliJ and some average knowledge on how to work with IntelliJ. We are working on an extended guide, that doesn´t require any previous knowledge, but due to the plentyful tutorials on the internet we don´t see it as high priority task.
+
+<!-- https://www.minecraftforum.net/forums/archive/tutorials/931691-minecraft-modding-with-jetbrains-intellij-idea -->
+<!-- https://mcreator.net/wiki/working-mcreator-workspaces-intellij-idea -->
