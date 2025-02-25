@@ -2,7 +2,7 @@ In order to get started helping develop the mod, a few things need to be set up 
 | Table of Contents |
 |-------------------|
 | [Running the Mod](#Running-the-Mod) |
-| [Textures, Models and Animations](#Textures,-Models-and-animations) |
+| [Textures, Models and Animations](#textures-models-and-animations) |
 | [Sounds](#Sounds) |
 | [Development Enviroment](#development-enviroment) |
 
