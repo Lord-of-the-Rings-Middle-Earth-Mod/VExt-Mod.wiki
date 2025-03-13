@@ -11,7 +11,7 @@ Those roles are:
 |:------------------|
 | [Contributors](#contributors) |
 | [Moderators](#moderators) |
-| [Maintainers](#maintainer) |
+| [Maintainers](#maintainers) |
 | [Lead Maintainer](#lead-maintainer) |
 
 ## Contributors
