@@ -4,10 +4,22 @@ Minecrafts art style is based on simplicity, which can be listed as reason for a
 The following style is centered around the 16x16x16 pixels per minecraft block and only few named exceptions are made. However we do intend to also provide texture packs with a 32x32x32 and a 64x64x64 resolution over the time. Those texture packs will, except for the resolution, also follow these guidelines.
 
 | **Table of Contents** |
-|:--------------------------------|
+|:----------------------|
 | [Introduction](#introduction) |
+| [Modelling](#modelling) |
+| [Texturing](#texturing) |
 
 # Modelling
+
+| Content |
+|:------- |
+| [Element Count](#element-count) |
+| [Shape Depiction](#shape-depiction) |
+| [UV Mapping](#uv-mapping) |
+| [Mixels](#mixels) |
+| [Size and Proportion](#size-and-proportion) |
+
+
 The Model should describe the overall shape of an object.
 ## Element Count
 Some objects will contain several elements to make them look more recognisable, like the Lectern for example with 3 Elements (the base, the leg and the slab) or the anvil that follows the same concept.
@@ -28,6 +40,16 @@ Mixels are Elements of mixed resolution and are completely in violation of the m
 ## Size and Proportion
 
 # Texturing
+
+| Content |
+|---------|
+| [HSV](#hsv) |
+| [Color Ramp and Palettes](#color-ramp-and-palettes) |
+| [Lines and Shapes](#lines-and-shapes) |
+| [Item Textures](#item-textures) |
+| [Block Textures](#block-textures) |
+| [Entity Textures](#entity-textures) |
+
 The texture of an object adds the details to the shape defined by the model.
 ## HSV
 
