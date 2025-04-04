@@ -323,8 +323,76 @@ Releases are planned and followed through by maintainers only. The different Rel
 
 | Release Type |
 | ------------ |
+| [Versioning](#versioning) |
 | [Planned Release](#planned-release) |
 | [Hotfix](#Hotfix) |
+
+## Versioning
+
+With our versioning, we strive to follow [semantic versioning](https://semver.org/), but we have defined additional rules to cover scenarios that are left open by semantic versioning.
+
+All of our versions should follow the structure `<major>.<minor>.<patch>-<prerelease>+<mc-version>`, with the following rules:
+
+### Major Version (X.0.0)
+
+**When to increase the Major version:**
+- **Breaking changes** in gameplay or mod compatibility that make old worlds, datapacks, or other mod components **no longer function correctly**.
+  - **Changes to world generation** that break compatibility with old worlds (e.g., biome placements or block structures are modified).
+  - **Changes to the API or mod functions** that make **old datapacks incompatible**.
+  - **Incompatible changes** to how the mod works, such as adding new APIs or removing functions used by datapacks.
+  - Changes that **break compatibility with old worlds** or **significantly alter gameplay**.
+
+**Example:**
+- `0.9.0 → 1.0.0`: Changes to **world generation** that make old worlds incompatible.
+- `1.1.0 → 2.0.0`: Changes to the API for datapacks, making old datapacks incompatible.
+- `1.0.0 → 2.0.0`: Drastic changes to world generation (e.g., more realistic rivers) that make old worlds incompatible.
+
+### Minor Version (X.Y.0)
+
+**When to increase the Minor version:**
+- **New features or significant additions** that improve the gameplay, but **do not introduce breaking changes**.
+  - Adding new **biomes**, **items**, **mechanics**, or other features that enhance gameplay.
+  - **Changes to existing features** that are **backward-compatible** (e.g., improvements to the factions system, new APIs for datapacks, but old datapacks still work).
+  - **API expansions** for datapacks, where old datapacks still function, but they can now take advantage of new features.
+
+**Example:**
+- `0.2.0 → 0.3.0`: New **factions system** is added, but old datapacks and worlds remain compatible.
+- `1.0.0 → 1.1.0`: **New biomes** are added to the world, but old datapacks do not need to be updated.
+- `1.1.0 → 1.2.0`: **New features** for datapacks are added, but old datapacks remain compatible.
+
+### Patch Version (X.Y.Z)
+
+**When to increase the Patch version:**
+- **Bug fixes**, **small improvements**, or **minor changes** that **do not affect gameplay** or **compatibility** with existing worlds or datapacks.
+  - Fixes for **existing issues** or **minor improvements** without changing the mod's functionality or behavior.
+
+**Example:**
+- `0.2.0 → 0.2.1`: A **bug fix** is made for a block not loading correctly in the world.
+- `1.0.0 → 1.0.1`: A fix for an **item not working correctly**.
+- `1.1.0 → 1.1.1`: Small adjustments or **bug fixes** to the API that don't affect datapack compatibility.
+
+### Prereleases (e.g., -alpha, -beta)
+
+**When to use Prereleases:**
+- **Prerelease versions** are intended for testing or early adopters. These are not stable and may contain bugs.
+  - Prereleases are useful for **alpha** or **beta builds** that showcase changes before they are considered stable.
+  - A prerelease is denoted with a `-<prerelease>` suffix, such as `1.0.0-alpha` or `1.0.0-beta`.
+  - They are often used in the early stages of development to gather feedback and test the mod before final release.
+
+**Example:**
+- `0.9.0-alpha`: An early **alpha version** of the mod before `1.0.0` is released.
+- `1.0.0-beta`: A **beta version** of the mod before final release.
+
+### Build Metadata (+<minecraft-version>)
+
+**When to use Build Metadata:**
+- **Build metadata** indicates the supported **Minecraft version** and is especially useful when a new Minecraft version introduces **incompatible changes**, but the mod itself does not require functional changes.
+  - Build metadata is added with a `+` and the specific Minecraft version to indicate which version of Minecraft is supported.
+
+**Example:**
+- `1.0.0+1.20.1`: The mod is compatible with Minecraft version 1.20.1.
+- `1.0.1+1.20.2`: The mod is compatible with Minecraft version 1.20.2.
+- `1.0.0+2.0.0`: The mod is compatible with Minecraft version 2.0.0 (e.g., after an incompatible change introduced by Minecraft).
 
 ## Planned Release
 ### Planning the release
@@ -341,7 +409,7 @@ As soon as a date where all issues will be done can be estimated, maintainers wi
 
 ### The release
 On the release day, the responsible maintainer will be present at the announced time in the voice-channel. The actions he will take while performing the release will be streamed for any interested people who wish to watch and follow the release. The maintainer has following responsibilities performing the release:
-1. Increase the version of the Mod in the *gradle.properties*, following [Semantic Versioning](https://semver.org/)
+1. Increase the version of the Mod in the *gradle.properties*, following our [versioning](#versioning)
 2. Check the changelog for completeness, add missing entries.
 3. Check the CONTRIBUTORS-file for completeness
 4. Merge the Release-Branch into the master branch.
