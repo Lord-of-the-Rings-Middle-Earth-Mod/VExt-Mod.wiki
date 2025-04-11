@@ -148,9 +148,9 @@
 | gold_smooth_overlay | Block-Overlay | Ano_Jedt |  
 | gold_smooth_slab_overlay | Block-Overlay | Ano_Jedt |  
 | gold_tiles_overlay | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_one[^1] | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_three[^2] | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_two[^3] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_one [^1] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_three [^2] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_two [^3] | Block-Overlay | Ano_Jedt |  
 | overgrown_overlay | Block-Overlay | Ano_Jedt |  
 | silver_brick_overlay | Block-Overlay | Ano_Jedt |  
 | silver_fancy_bricks_overlay | Block-Overlay | Ano_Jedt |  
