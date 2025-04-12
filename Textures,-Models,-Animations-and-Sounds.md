@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> The following list should contain all textures, models, animations and sounds created by the community for this mod. All models generated with DataGen are not listed.
+
+> [!NOTE]
+> Footnotes for some reason are not supported by GitHub Wikis atm, and therefor will not work properly in this document. But since they are useful none the less and we have hopes they will be supported by GitHub Wikis in the future we have used them none the less.
+
 # Textures
 | Texture | Type | Thanks To |
 | --- | --- | --- |
@@ -148,9 +154,9 @@
 | gold_smooth_overlay | Block-Overlay | Ano_Jedt |  
 | gold_smooth_slab_overlay | Block-Overlay | Ano_Jedt |  
 | gold_tiles_overlay | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_one [^1] | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_three [^2] | Block-Overlay | Ano_Jedt |  
-| mossy_overlay_two [^3] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_one[^1] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_three[^2] | Block-Overlay | Ano_Jedt |  
+| mossy_overlay_two[^3] | Block-Overlay | Ano_Jedt |  
 | overgrown_overlay | Block-Overlay | Ano_Jedt |  
 | silver_brick_overlay | Block-Overlay | Ano_Jedt |  
 | silver_fancy_bricks_overlay | Block-Overlay | Ano_Jedt |  
@@ -169,13 +175,97 @@
 | hobbit_2 | Entity | bakbar |  
 | pine_sign | Entity | bakbar |  
 | pine_hanging_sign | Entity | bakbar |
-| pine_hanging_sign_gui | Gui | bakbar |
+| pine_hanging_sign_gui | Gui | bakbar | 
+| baked_tomato | Item | marja2000 |  
+| bronze_axe | Item | bakbar |  
+| bronze_boots | Item | bakbar |  
+| bronze_chestplate | Item | bakbar |  
+| bronze_helmet | Item | bakbar |  
+| bronze_hoe | Item | bakbar |  
+| bronze_ingot | Item | bakbar |  
+| bronze_leggings | Item | bakbar |  
+| bronze_pickaxe | Item | bakbar |  
+| bronze_shovel | Item | bakbar |  
+| bronze_sword | Item | bakbar |  
+| cooked_corn | Item | marja2000 |  
+| corn | Item | marja2000 |  
+| corn_seeds | Item | marja2000 |  
+| hanging_pine_sign | Item | bakbar |  
+| lettuce | Item | unkown |  
+| pine_boat | Item | bakbar |  
+| pine_chest_boat | Item | bakbar |  
+| pine_planks_door | Item | unknonw |  
+| pine_sign | Item | bakbar |  
+| raw_tin | Item | bakbar or Ano_Jedt |  
+| tin_ingot | Item | bakbar or Ano_Jedt |  
+| tomato | Item | marja2000 |  
+| tomato_seeds | Item | marja2000 |
+| bronze_layer_1 | Armor | bakbar |  
+| bronze_layer_2 | Armor | bakbar |
 
 # Models
-| Models | Type | Thanks To |
-| --- | --- | --- |
-|  |  |  |
-
+| Model | Type | Thanks To |  
+| ------------- | ------------- | -------- |  
+| beetroot_crate | Block-Model | Anedhel |  
+| button_all_overlay | Block-Model | Anedhel |  
+| button_all_two_overlay | Block-Model | Anedhel |  
+| button_inventory_all_overlay | Block-Model | Anedhel |  
+| button_inventory_all_two_overlay | Block-Model | Anedhel |  
+| button_pressed_all_overlay | Block-Model | Anedhel |  
+| button_pressed_all_two_overlay | Block-Model | Anedhel |  
+| carrot_crate | Block-Model | Anedhel |  
+| corn_crate | Block-Model | Anedhel |  
+| cube_all_overlay | Block-Model | Anedhel |  
+| cube_all_two_overlay | Block-Model | Anedhel |  
+| inner_stairs_all_overlay | Block-Model | Anedhel |  
+| inner_stairs_all_two_overlay | Block-Model | Anedhel |  
+| lettuce_crate | Block-Model | Anedhel |  
+| outer_stairs_all_overlay | Block-Model | Anedhel |  
+| outer_stairs_all_two_overlay | Block-Model | Anedhel |  
+| pavement_inner_stairs_overlay | Block-Model | Anedhel |  
+| pavement_inner_stairs_two_overlay | Block-Model | Anedhel |  
+| pavement_outer_stairs_overlay | Block-Model | Anedhel |  
+| pavement_outer_stairs_two_overlay | Block-Model | Anedhel |  
+| pavement_overlay | Block-Model | Anedhel |  
+| pavement_slab_overlay | Block-Model | Anedhel |  
+| pavement_slab_top_overlay | Block-Model | Anedhel |  
+| pavement_slab_top_two_overlay | Block-Model | Anedhel |  
+| pavement_slab_two_overlay | Block-Model | Anedhel |  
+| pavement_stairs_overlay | Block-Model | Anedhel |  
+| pavement_stairs_two_overlay | Block-Model | Anedhel |  
+| pavement_two_overlay | Block-Model | Anedhel |  
+| pillar_overlay | Block-Model | Anedhel |  
+| pillar_slab_overlay | Block-Model | Anedhel |  
+| pillar_slab_top_overlay | Block-Model | Anedhel |  
+| pillar_slab_top_two_overlay | Block-Model | Anedhel |  
+| pillar_slab_two_overlay | Block-Model | Anedhel |  
+| pillar_two_overlay | Block-Model | Anedhel |  
+| potato_crate | Block-Model | Anedhel |  
+| pressure_plate_down_all_overlay | Block-Model | Anedhel |  
+| pressure_plate_down_all_two_overlay | Block-Model | Anedhel |  
+| pressure_plate_up_all_overlay | Block-Model | Anedhel |  
+| pressure_plate_up_all_two_overlay | Block-Model | Anedhel |  
+| slab_all_overlay | Block-Model | Anedhel |  
+| slab_all_two_overlay | Block-Model | Anedhel |  
+| slab_top_all_overlay | Block-Model | Anedhel |  
+| slab_top_all_two_overlay | Block-Model | Anedhel |  
+| smooth_overlay | Block-Model | Anedhel |  
+| smooth_slab_overlay | Block-Model | Anedhel |  
+| smooth_slab_top_overlay | Block-Model | Anedhel |  
+| smooth_slab_top_two_overlay | Block-Model | Anedhel |  
+| smooth_slab_two_overlay | Block-Model | Anedhel |  
+| smooth_two_overlay | Block-Model | Anedhel |  
+| stairs_all_overlay | Block-Model | Anedhel |  
+| stairs_all_two_overlay | Block-Model | Anedhel |  
+| tomato_crate | Block-Model | Anedhel |  
+| wall_inventory_all_overlay | Block-Model | Anedhel |  
+| wall_inventory_all_two_overlay | Block-Model | Anedhel |  
+| wall_post_all_overlay | Block-Model | Anedhel |  
+| wall_post_all_two_overlay | Block-Model | Anedhel |  
+| wall_side_all_overlay | Block-Model | Anedhel |  
+| wall_side_all_two_overlay | Block-Model | Anedhel |  
+| wall_side_tall_all_overlay | Block-Model | Anedhel |  
+| wall_side_tall_all_two_overlay | Block-Model | Anedhel |
 
 # Animations
 | Animation | Mob | Thanks To |
