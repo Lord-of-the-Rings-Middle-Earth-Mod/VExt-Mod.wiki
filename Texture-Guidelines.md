@@ -38,6 +38,10 @@ By the UV Map it´s defined how a texture is applied to a model. Within minecraf
 Mixels are Elements of mixed resolution and are completely in violation of the minecraft art style. Mixels on models would be elements smaller than 1 pixel or overly inflated elements. They are to be avoided completely. If you really want to make a texture with a "higher" resolution, use a higher resolution and apply the texture for one of the higher resolution texture packs.
 
 ## Size and Proportion
+Considering a Minecraft block of 16x16x16 pixels being a cubic meter, a pixel is roughly 6.25cm´s long. When creating Models try to use stick to this scale, but recognisability and functionality takes priority over being to scale.
+>[!Note]
+> An elf in average is taller than a human, the steve model is considered a human model. Making elves taller than steve would make it impossible for them  to walk through 2 Block tall doors. A hobbit, on the other hand, is only 60cm to 1.2m tall, aka around a block in size, which would also not really fit into the world well.
+
 
 # Texturing
 
