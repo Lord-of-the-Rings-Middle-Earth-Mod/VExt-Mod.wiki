@@ -214,7 +214,6 @@
 | button_pressed_all_overlay | Block-Model | Anedhel |  
 | button_pressed_all_two_overlay | Block-Model | Anedhel |  
 | carrot_crate | Block-Model | Anedhel |  
-| corn_crate | Block-Model | Anedhel |  
 | cube_all_overlay | Block-Model | Anedhel |  
 | cube_all_two_overlay | Block-Model | Anedhel |  
 | inner_stairs_all_overlay | Block-Model | Anedhel |  
@@ -257,7 +256,6 @@
 | smooth_two_overlay | Block-Model | Anedhel |  
 | stairs_all_overlay | Block-Model | Anedhel |  
 | stairs_all_two_overlay | Block-Model | Anedhel |  
-| tomato_crate | Block-Model | Anedhel |  
 | wall_inventory_all_overlay | Block-Model | Anedhel |  
 | wall_inventory_all_two_overlay | Block-Model | Anedhel |  
 | wall_post_all_overlay | Block-Model | Anedhel |  
