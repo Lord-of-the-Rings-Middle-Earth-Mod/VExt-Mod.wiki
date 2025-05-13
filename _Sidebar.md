@@ -16,4 +16,4 @@
 
 ### Code Documentation
 
-- []()
+- [Project Strukture](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Project-Structure)
