@@ -87,31 +87,20 @@ All source files should be following the same structure:
 - Getters and Setters when needed.
 
 ## Translation File Structure
-`en_us.json` is the base language file and all others should use the same order.
+`en_us.json` is the base language file and language files provided by crowdin always have the same order.
+If you don´t want to work with crowdin, but rather translate the file manually, always keep the same order.
 
-In general following order should be used:
-1. item groups
-2. items
-   1. spawn eggs
-   2. weapons and tools
-   3. armor
-   4. boats
-   5. raw ores and ingots
-   6. crops and seeds
-3. blocks
-   1. crop crates
-   2. ores, blocks of raw ores and ingots
-   3. wood blocks
-   4. stone blocks
-
-Within those sections of translations they should be grouped by vanilla additions and mod things. 
-Those groups should than be ordered alphabetical, with variations of the same block being group together.
-This means if you add Chalk, you also have Chalk Stairs, Chalk Slabs, etc. and Cobbled Chalk, Chalk Bricks, with their different blocks, grouped together.
+As we want to use en_us as fallback language, never leave a translation empty.
 
 # Code Conventions
-- avoid empty bodies, add the reason as a comment within the body
-- avoid multicatches, add the reason as a comment within the body of the multicatch
-- Use Minecraft and Fabric tags before implementing custom tags
+
+> [!Note]
+> The Code Conventions will be adjusted as needed. If we notice something that should be a convention, we make it one.
+> The date behind each convention marks the date it has been added.
+
+- avoid empty bodies, add the reason as a comment within the body <sub>27.05.25</sub>
+- avoid multicatches, add the reason as a comment within the body of the multicatch <sub>27.05.25</sub>
+- Use Minecraft and Fabric tags before implementing custom tags <sub>27.05.25</sub>
 
 # Style Guide
 | **Content**                                                                               |
@@ -444,3 +433,13 @@ In any other file, stick to using tabs to indent, with a tabsize of 4.
 # Naming
 
 # Comments and Documentation
+
+## Comments
+Comments explaining, what the code is doing, are to be avoided. The code should be written so the functionality doesn´t need to be explained.
+When you purposefully disregard a Code Convention, always put the reason as comment at the location of the violation.
+When your code contains warnings, there should also be an explanation as to why the warning is not fixed, also in a comment at the location of the warning. 
+
+## Documentation
+Each Class and Method is required to have JavaDoc Comments. Within those comments, a short discription what the function/class is used for should be given. Do not explain the code. The only exceptions to this rule are:
+1. Getter and Setter, as long as they don´t edit the value before returning, setting it.
+2. Constructors
