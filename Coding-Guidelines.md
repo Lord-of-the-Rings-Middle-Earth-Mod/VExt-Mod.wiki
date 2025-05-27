@@ -436,7 +436,9 @@ In any other file, stick to using tabs to indent, with a tabsize of 4.
 
 ## Comments
 Comments explaining, what the code is doing, are to be avoided. The code should be written so the functionality doesn´t need to be explained.
+
 When you purposefully disregard a Code Convention, always put the reason as comment at the location of the violation.
+
 When your code contains warnings, there should also be an explanation as to why the warning is not fixed, also in a comment at the location of the warning. 
 
 ## Documentation
