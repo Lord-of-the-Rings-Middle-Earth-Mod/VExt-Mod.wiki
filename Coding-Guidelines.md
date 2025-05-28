@@ -432,6 +432,25 @@ In any other file, stick to using tabs to indent, with a tabsize of 4.
 
 # Naming
 
+## Classnames
+A class name should use Camel-cases and consist of nouns that clearly describe, what the class is. `ModStoneBlocks` makes clear, that within that class the Stone Blocks of the Mod are registered. If a class, like the `ModStoneBlocks` is used to register several objects, the name should be a plural. If the class is the implementation of one specific thing, for example the `ModPillarBlock`, the name should not be plural.
+
+If the content of the class is something mod-specific, the name should contain a leading "Mod..." in the name. 
+Examples for this would be the `ModStoneTypes` and the `StoneTypes` classes, where one is exclusive mod-specific blocks and the other class is for extending the vanilla blocks to the mod standards.
+> [!Note]
+> The class `StoneTypes` will be implemented in the future, extending the vanilla stone blocks, like deepslate, andesite, etc.
+
+### Enums
+Enums should always have a plural Name, as they always are an enumeration and thus not the implementation of one single thing.
+
+### Interfaces
+As there is discrepancy in the java community whether or not interface-names should lead with the notorious `I` and there is no preference on our side, we decided to follow the Naming used by Fabric, which does not use a leading `I` for interfaces.
+
+## Variables
+
+In general, names of variables declared as `final` are to be written in capital letters only, otherwise variable names should not contain any capital letters.
+The names should be chosen in a way, that there is no extra description necessary as to what the variable is used for.
+
 # Comments and Documentation
 
 ## Comments
