@@ -17,6 +17,9 @@ Following you will find a in depth description of all workflows used within this
 | [Priorities](#priorities)                                          |
 | [Bug Fixing](#bug-fixing)                                          |
 | [Release](#release)                                                |
+
+![Bug Reporting Workflow Diagram](https://media.discordapp.net/attachments/1259092221240807505/1376852284402569246/bug-report-flow.png?ex=683f66dd&is=683e155d&hm=ebf29a29a6a9ee412808a890540502134b5f9a2a04eeb1895832653f221b6948&=&format=webp&quality=lossless&width=350&height=525)
+
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
 Please provide as much and as detailed information as you can.
@@ -56,6 +59,8 @@ Alongside the release we will note the bugfix in the changelog and release-notes
 | [Open discussion](#open-discussion)                                |
 | [Voting](#voting)                                                  |
 | [Vote evaluation](#vote-evaluation)                                |
+
+![Suggestion Workflow Diagram](https://media.discordapp.net/attachments/1259092221240807505/1378386011335163994/suggestion-flow.png?ex=683fb542&is=683e63c2&hm=ae2c252e8bb6a78c7a8bda5d99df663ce5d39e557616487329b17070488088ad&=&format=webp&quality=lossless&width=383&height=575)
 
 ## Making a suggestion
 Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
@@ -280,6 +285,9 @@ After the test has been documented in the issue, you´ll take following actions 
   - Notify the developer of the issue about the failed test
 
 ## Code
+
+![Code Contribution Workflow](https://media.discordapp.net/attachments/1259092221240807505/1378386010110558339/Code_Contribution.png?ex=683fb541&is=683e63c1&hm=82d0e101ae925bb3f4cde35557bfaea70ed73f3fe6552704af41c7076e726eb0&=&format=webp&quality=lossless&width=383&height=575)
+
 When you wish to contribute code, make sure you have an IDE set up properly. We provide a tutorial on how to set up [IntelliJ IDEA](), if you are using a different IDE and can provide a tutorial on how to set it up contact the maintainers.
 
 Before you dive into coding, make sure you have read and understand our [Coding Guidelines](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Coding-Guidelines) as they are required for a Pull Request to be approved. 
