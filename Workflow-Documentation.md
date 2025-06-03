@@ -162,6 +162,10 @@ Following branches can be found.
 | [Release-Branches](#release-branch) |
 | [Hot-Fix-Branches](#hot-fix-branch) |
 
+![Branching Strukture](https://media.discordapp.net/attachments/1259092221240807505/1378788840663285950/branch_strategy.png?ex=683fdaec&is=683e896c&hm=115241dd442d0a72ab1db71a9f60dcc3cf2ae6763d558645ec74677d048a0c01&=&format=webp&quality=lossless&width=1458&height=575)
+> [!NOTE]
+> The above diagram only shows the main master branch and no master branches for specific Java Versions. We will update the diagram in due time, but think it gets the idea across already.
+
 ## Master
 The master-branch will always contain the latest released version in the latest minecraft version we support. This branch is not to be touched by anybody except maintainers, that perform a release.
 
