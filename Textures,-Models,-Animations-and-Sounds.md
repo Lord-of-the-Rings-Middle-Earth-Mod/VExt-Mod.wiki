@@ -4,6 +4,31 @@
 > [!NOTE]
 > Footnotes for some reason are not supported by GitHub Wikis atm, and therefor will not work properly in this document. But since they are useful none the less and we have hopes they will be supported by GitHub Wikis in the future we have used them none the less.
 
+# Test
+
+| Name                    | Andesite | Basalt | Blueslate                                      | Chalk | Conglomerate | Deepslate | Diabas | Diorite | Gabbro | Gneis | Granite | Limestone | Marble | Obsidian | Porphyr | Sandstone | Stone |
+| ----------------------- | -------- | ------ | ---------------------------------------------- | ----- | ------------ | --------- | ------ | ------- | ------ | ----- | ------- | --------- | ------ | -------- | ------- | --------- | ----- |
+| Block                   |          |        | ![[a_blueslate.png\|50]]                       |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Block<br>Cracked        |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Cobbled                 |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Cobble Brick            |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Cobble Brick<br>Cracked |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Brick                   |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Brick<br>Cracked        |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Tiles                   |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| Tiles<br>Cracked        |          |        |                                                |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P                     |          |        | ![[e_polished_blueslate.png\|50]]              |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P<br>Cracked          |          |        | ![[e_cracked_polished_blueslate.png\|50]]      |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Slab                |          |        | ![[e_polished_slab_blueslate.png\|50]]         |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Slab<br>Cracked     |          |        | ![[e_cracked_polished_slab_blueslate.png\|50]] |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Brick               |          |        | ![[f_smoothbrick_blueslate.png\|50]]           |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Brick<br>Cracked    |          |        | ![[f_cracked_smoothbrick_blueslate.png\|50]]   |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P FancyB              |          |        | ![[g_fancybrick_blueslate.png\|50]]            |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P FancyB<br>Cracked   |          |        | ![[g_cracked_fancybrick_blueslate.png\|50]]    |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Pavement            |          |        | ![[h_pavement_blueslate.png\|50]]              |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+| S/P Pavement<br>Cracked |          |        | ![[h_cracked_pavement_blueslate.png\|50]]      |       |              |           |        |         |        |       |         |           |        |          |         |           |       |
+
+
 # Textures
 | Texture | Type | Thanks To |
 | --- | --- | --- |
