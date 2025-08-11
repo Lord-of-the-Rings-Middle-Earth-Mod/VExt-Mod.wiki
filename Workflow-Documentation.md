@@ -18,7 +18,7 @@ Following you will find a in depth description of all workflows used within this
 | [Bug Fixing](#bug-fixing)                                          |
 | [Release](#release)                                                |
 
-![Bug Reporting Workflow Diagram](https://media.discordapp.net/attachments/1259092221240807505/1376852284402569246/bug-report-flow.png?ex=683f66dd&is=683e155d&hm=ebf29a29a6a9ee412808a890540502134b5f9a2a04eeb1895832653f221b6948&=&format=webp&quality=lossless&width=350&height=525)
+<img width="1024" height="1536" alt="bug-report-flow" src="https://github.com/user-attachments/assets/245644b5-60fd-4eda-8001-0f13c81fe8f1" />
 
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
@@ -60,7 +60,7 @@ Alongside the release we will note the bugfix in the changelog and release-notes
 | [Voting](#voting)                                                  |
 | [Vote evaluation](#vote-evaluation)                                |
 
-![Suggestion Workflow Diagram](https://media.discordapp.net/attachments/1259092221240807505/1378386011335163994/suggestion-flow.png?ex=683fb542&is=683e63c2&hm=ae2c252e8bb6a78c7a8bda5d99df663ce5d39e557616487329b17070488088ad&=&format=webp&quality=lossless&width=383&height=575)
+<img width="1024" height="1536" alt="suggestion-flow" src="https://github.com/user-attachments/assets/40db6ef9-06f5-475f-9948-58496f2eb389" />
 
 ## Making a suggestion
 Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
@@ -162,7 +162,8 @@ Following branches can be found.
 | [Release-Branches](#release-branch) |
 | [Hot-Fix-Branches](#hot-fix-branch) |
 
-![Branching Strukture](https://media.discordapp.net/attachments/1259092221240807505/1378788840663285950/branch_strategy.png?ex=683fdaec&is=683e896c&hm=115241dd442d0a72ab1db71a9f60dcc3cf2ae6763d558645ec74677d048a0c01&=&format=webp&quality=lossless&width=1458&height=575)
+![branching strategie](https://github.com/user-attachments/assets/9dfc0b4d-84e1-4838-b512-70b2c72ea99b)
+
 > [!NOTE]
 > The above diagram only shows the main master branch and no master branches for specific Java Versions. We will update the diagram in due time, but think it gets the idea across already.
 
@@ -290,7 +291,7 @@ After the test has been documented in the issue, you´ll take following actions 
 
 ## Code
 
-![Code Contribution Workflow](https://media.discordapp.net/attachments/1259092221240807505/1378386010110558339/Code_Contribution.png?ex=683fb541&is=683e63c1&hm=82d0e101ae925bb3f4cde35557bfaea70ed73f3fe6552704af41c7076e726eb0&=&format=webp&quality=lossless&width=383&height=575)
+<img width="1024" height="1536" alt="Code Contribution" src="https://github.com/user-attachments/assets/0f06328e-10b1-405b-8c4b-0cc49802d9ae" />
 
 When you wish to contribute code, make sure you have an IDE set up properly. We provide a tutorial on how to set up [IntelliJ IDEA](), if you are using a different IDE and can provide a tutorial on how to set it up contact the maintainers.
 
