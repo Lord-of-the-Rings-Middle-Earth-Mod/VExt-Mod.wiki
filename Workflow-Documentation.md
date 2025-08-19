@@ -291,7 +291,7 @@ After the test has been documented in the issue, you´ll take following actions 
 
 ## Code
 
-<img width="1024" height="1536" alt="Code Contribution" src="https://github.com/user-attachments/assets/0f06328e-10b1-405b-8c4b-0cc49802d9ae" />
+<img width="512" height="768" alt="Code Contribution" src="https://github.com/user-attachments/assets/0f06328e-10b1-405b-8c4b-0cc49802d9ae" />
 
 When you wish to contribute code, make sure you have an IDE set up properly. We provide a tutorial on how to set up [IntelliJ IDEA](), if you are using a different IDE and can provide a tutorial on how to set it up contact the maintainers.
 
