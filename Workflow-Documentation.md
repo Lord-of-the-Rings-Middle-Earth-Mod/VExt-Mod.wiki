@@ -18,7 +18,7 @@ Following you will find a in depth description of all workflows used within this
 | [Bug Fixing](#bug-fixing)                                          |
 | [Release](#release)                                                |
 
-<img width="1024" height="1536" alt="bug-report-flow" src="https://github.com/user-attachments/assets/245644b5-60fd-4eda-8001-0f13c81fe8f1" />
+<img width="512" height="768" alt="bug-report-flow" src="https://github.com/user-attachments/assets/245644b5-60fd-4eda-8001-0f13c81fe8f1" />
 
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
