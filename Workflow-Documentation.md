@@ -60,7 +60,7 @@ Alongside the release we will note the bugfix in the changelog and release-notes
 | [Voting](#voting)                                                  |
 | [Vote evaluation](#vote-evaluation)                                |
 
-<img width="1024" height="1536" alt="suggestion-flow" src="https://github.com/user-attachments/assets/40db6ef9-06f5-475f-9948-58496f2eb389" />
+<img width="512" height="768" alt="suggestion-flow" src="https://github.com/user-attachments/assets/40db6ef9-06f5-475f-9948-58496f2eb389" />
 
 ## Making a suggestion
 Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
