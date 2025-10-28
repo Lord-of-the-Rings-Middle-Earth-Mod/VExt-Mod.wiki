@@ -18,7 +18,44 @@ Following you will find a in depth description of all workflows used within this
 | [Bug Fixing](#bug-fixing)                                          |
 | [Release](#release)                                                |
 
-<img width="512" height="768" alt="bug-report-flow" src="https://github.com/user-attachments/assets/245644b5-60fd-4eda-8001-0f13c81fe8f1" />
+```mermaid
+stateDiagram-v2
+    direction LR
+
+    [*] --> BugReport: "Reported via Discord/GitHub"
+
+    state Planning {
+        BugReport --> Validation: "Info collected & tests"
+        Validation --> Prioritizing: "All info collected"
+        state Prioritizing {
+            [*] --> Critical
+            [*] --> High
+            [*] --> Medium
+            [*] --> Low
+            Critical --> Board
+            High --> Board
+            Medium --> Board
+            Low --> Board
+        }
+        Board --> BugFixing: "Developer works on bug"
+    }
+
+    state Fix {
+        BugFixing --> PR: "Pull Request created"
+        PR --> CodeReview: "Code Review"
+        CodeReview --> Testing: "Testing"
+        Testing --> FixedBug: "Development done"
+        FixedBug --> HotFix: "Critical oder urgent High"
+        FixedBug --> NextRelease: "Scheduled release"
+        CodeReview --> BugFixing: "Changes required"
+        Testing --> BugFixing: "Test failed"
+    }
+
+    state Release {
+        HotFix --> [*]
+        NextRelease --> [*]
+    }
+```
 
 ## Reporting the Bug
 When you wish to report a bug, you can do so either in our [bug-report channel](https://discord.com/channels/1237739289689985138/1286200697045520405) on our discord, or using the [bug-report issue template]() here on GitHub.
