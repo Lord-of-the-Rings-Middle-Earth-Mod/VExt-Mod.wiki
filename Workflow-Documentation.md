@@ -168,6 +168,48 @@ Each issue always should have one status and move from status to status as the d
 | Done | Issues that are all tested and only wait on the release. |
 | Closed | Issues that are released. Issues are moved here by Maintainers when a release is completed. |
 
+```mermaid
+flowchart LR
+
+    %% Start
+    A([New Issue Created]) --> B[Backlog]
+
+    %% Backlog to Planned
+    B -->|Maintainer plans issue| C[Planned]
+
+    %% Planned to In Progress
+    C -->|Contributor picks up issue| D[In Progress]
+
+    %% Work phase
+    D -->|Pull Request created| E[In Review]
+
+    %% Review outcomes
+    E -->|Review approved & PR merged| F[Testing]
+    E -->|Changes requested| D
+
+    %% Testing outcomes
+    F -->|Test successful| G[Done]
+    F -->|Test failed| D
+
+    %% Release process
+    G -->|Included in release| H[Closed]
+
+    %% End
+    H --> I([Issue Closed])
+
+    %% Optional fast-tracks
+    B -->|High priority issue| D
+
+    %% Styling / descriptions
+    classDef state fill:#e0f7fa,stroke:#0097a7,color:#004d40,stroke-width:1px;
+    classDef decision fill:#fff9c4,stroke:#fbc02d,color:#795548,stroke-width:1px;
+    classDef terminal fill:#c8e6c9,stroke:#2e7d32,color:#1b5e20,stroke-width:1px;
+
+    class B,C,D,E,F,G,H state;
+    class A,I terminal;
+
+```
+
 ## Issue Tacker
 The Issue Tracker, tracks all issues, that are planned for a release, until they are released.
 
