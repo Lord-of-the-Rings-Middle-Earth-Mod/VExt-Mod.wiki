@@ -20,7 +20,6 @@ Following you will find a in depth description of all workflows used within this
 
 ```mermaid
 stateDiagram-v2
-    direction LR
 
     [*] --> BugReport: "Reported via Discord/GitHub"
 
@@ -169,7 +168,7 @@ Each issue always should have one status and move from status to status as the d
 | Closed | Issues that are released. Issues are moved here by Maintainers when a release is completed. |
 
 ```mermaid
-flowchart LR
+flowchart TD
 
     %% Start
     A([New Issue Created]) --> B[Backlog]
