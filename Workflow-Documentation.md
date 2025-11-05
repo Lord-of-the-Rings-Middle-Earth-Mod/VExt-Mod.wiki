@@ -96,7 +96,44 @@ Alongside the release we will note the bugfix in the changelog and release-notes
 | [Voting](#voting)                                                  |
 | [Vote evaluation](#vote-evaluation)                                |
 
-<img width="512" height="768" alt="suggestion-flow" src="https://github.com/user-attachments/assets/40db6ef9-06f5-475f-9948-58496f2eb389" />
+```mermaid
+flowchart TD
+
+    %% ===== PHASE 1: DISCUSSION =====
+    A([Suggestion Submitted]):::terminal
+    A --> B[💬 Discussion Phase<br>1–2 weeks]
+    B -->|Discussion closed by Maintainers| C[📝 Maintainers summarize feedback<br/>and create Implementation Proposal]
+
+    %% ===== PHASE 2: REVIEW =====
+    C -->|Lead Maintainer vetoes| X[❌ Suggestion Rejected]
+    C -->|No veto| D[🗳 Voting Phase<br>up to 2 weeks]
+
+    %% ===== PHASE 3: VOTING RESULTS =====
+    D -->|Majority supports proposal| E[✅ Accepted ➜ Feature Planned & Issue Created]
+    D -->|Minor adjustments suggested| F[🛠 Minor Edits ➜ Short Veto Period]
+    D -->|Option 3: Major Overhaul| C
+    D -->|Rejected by vote| X
+    D -->|Vote result very close| H[⚖️ Tie-Break Evaluation / Discord Vote]
+
+    %% ===== TIE-BREAK HANDLING =====
+    H -->|Feature desired| C
+    H -->|Feature unwanted| X
+
+    %% ===== PHASE 4: END =====
+    E --> Z([Process Complete]):::terminal
+    F --> Z
+    X --> Z
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:1px,color:#5d4037;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+    classDef rejected fill:#ffcdd2,stroke:#c62828,stroke-width:1px,color:#b71c1c,font-weight:bold;
+
+    class A,B,C,D,E,F,H,Z state;
+    class X rejected;
+    class A,Z terminal;
+```
 
 ## Making a suggestion
 Suggestions can be submitted either on our [discord](https://discord.com/channels/1237739289689985138/1283840850144792616) or via a [GitHub Discussion](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/discussions/categories/ideas-and-suggestions).
