@@ -44,7 +44,7 @@ stateDiagram-v2
         PR --> CodeReview: "Code Review"
         CodeReview --> Testing: "Testing"
         Testing --> FixedBug: "Development done"
-        FixedBug --> HotFix: "Critical oder urgent High"
+        FixedBug --> HotFix: "Critical or urgent High"
         FixedBug --> NextRelease: "Scheduled release"
         CodeReview --> BugFixing: "Changes required"
         Testing --> BugFixing: "Test failed"
