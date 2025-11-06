@@ -416,6 +416,47 @@ If you are interested in helping with Animations the process is generally the sa
 3. Commit your changes and the developer working on the issue will merge your branch into his as soon as he is ready to do so.
 
 ## Testing
+```mermaid
+flowchart TD
+
+    %% ===== START =====
+    A([Interested in testing the mod]):::terminal
+    A --> B[🧩 Set up Fabric environment]
+    B --> C[📋 Choose issue from 'Testing' column]
+    C --> D[👤 Assign yourself as tester<br/>or ask Contributor]
+
+    %% ===== TEST SETUP =====
+    D --> E[📦 Place provided .jar file<br/>in mod folder]
+    E --> F[▶️ Launch Minecraft & perform tests<br/>Follow developer notes / criteria]
+
+    %% ===== DOCUMENTATION =====
+    F --> G[📝 Document what and how you tested<br/>Post results in the issue]
+
+    %% ===== DECISION: TEST RESULT =====
+    G --> H{Test Result Evaluation}
+
+    %% ===== OUTCOMES =====
+    H -->|✅ Successful, no issues| I[Move issue ➜ 'Done']
+    H -->|⚠️ Successful, but unexpected behavior| J[Move issue ➜ 'Waiting'<br/>Notify Maintainers]
+    H -->|❌ Failed, no unexpected behavior| K[Move issue ➜ 'To-Do'<br/>Notify Developer & Maintainers]
+    H -->|💣 Failed, unexpected behavior| L[Move issue ➜ 'To-Do'<br/>Notify Maintainers & Developer<br/>about findings]
+
+    %% ===== END =====
+    I --> Z([Testing Process Complete]):::terminal
+    J --> Z
+    K --> Z
+    L --> Z
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:1px,color:#5d4037;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+
+    class A,B,C,D,E,F,G,H,I,J,K,L,Z state;
+    class A,Z terminal;
+
+```
+
 If you are interested in helping with testing the mod, you need to have set up fabric already. You can find a tutorial on how to set up fabric in the [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/master/README.md#how-to-install-the-mod-on-your-pc).
 
 You can find all issue that need testing on the [project board](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/1) in the column *Testing*. When you start testing please assign yourself to the issue (if you don´t have GitHub, ask a Contributor to assign himself in your name). The issue should contain a *.jar*-file, which you need to place in your mod folder in order to test the issue.
