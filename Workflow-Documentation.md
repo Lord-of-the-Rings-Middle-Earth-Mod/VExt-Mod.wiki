@@ -406,7 +406,36 @@ After the test has been documented in the issue, you´ll take following actions 
 
 ## Code
 
-<img width="512" height="768" alt="Code Contribution" src="https://github.com/user-attachments/assets/0f06328e-10b1-405b-8c4b-0cc49802d9ae" />
+```mermaid
+flowchart TD
+
+    %% ===== START =====
+    A([Issue moved to 'In Progress']):::terminal
+    A --> B[👨‍💻 Developer assigns themselves<br/>and creates Branch/Fork]
+
+    %% ===== DEVELOPMENT PHASE =====
+    B --> C[🧩 Implement changes<br/>Commit & push code]
+    C --> D[🧪 Developer Testing in IDE]
+
+    %% ===== TEST OUTCOME =====
+    D -->|Test failed| C
+    D -->|Test successful| E[📝 Document changes & test results<br/>in the issue]
+
+    %% ===== PULL REQUEST PHASE =====
+    E --> F[📤 Open Pull Request]
+    F --> G[🔍 Code Review by Contributor]
+
+    %% ===== REVIEW OUTCOMES =====
+    G -->|Changes requested| C
+    G -->|Approved & merged| H([✅ Development Process Complete]):::terminal
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+
+    class A,B,C,D,E,F,G,H state;
+    class A,H terminal;
+```
 
 When you wish to contribute code, make sure you have an IDE set up properly. We provide a tutorial on how to set up [IntelliJ IDEA](), if you are using a different IDE and can provide a tutorial on how to set it up contact the maintainers.
 
