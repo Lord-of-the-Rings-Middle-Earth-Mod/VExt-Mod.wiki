@@ -538,6 +538,45 @@ Once in the *Testing*-Column, anyone can grab the issue and start testing it usi
 Again, should changes be required again, we would prefer that you do those changes yourself. Should you not be able to make the required changes yourself, please inform the maintainers, so they can ensure that the issue can be finished.
 
 ## Code Review
+```mermaid
+flowchart TD
+
+    %% ===== START =====
+    A([Start Code Review Process]):::terminal
+    A --> B[📋 Open PR Overview<br/>Select unassigned Pull Request]
+    B --> C[👤 Assign yourself as Reviewer]
+    C --> D[🔍 Review Pull Request content]
+
+    %% ===== CHECK CRITERIA =====
+    D --> E[🧩 Check Coding Guidelines]
+    E --> F[🖼 Check Texture Guidelines]
+    F --> G[🧪 Verify Developer Tests<br/>and documentation in issue]
+    G --> H[📘 Ensure code is clear and understandable]
+    H --> I{Are changes or improvements required?}
+
+    %% ===== DECISIONS =====
+    I -->|❌ Changes required| J[💬 Request Changes<br/>Leave feedback for author]
+    I -->|💡 Improvements possible| K[👍 Approve PR<br/>Leave suggestions for improvement]
+    I -->|✅ No changes or suggestions| L[✅ Approve PR<br/>Leave positive feedback or praise]
+
+    %% ===== MERGE =====
+    J --> M[👨‍💻 Author revises code<br/>and updates PR]
+    K --> N[🧑‍💻 Author decides to merge<br/>with or without suggested changes]
+    L --> N
+    M --> D
+
+    N --> Z([PR Merged – Review Complete]):::terminal
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:1px,color:#5d4037;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,Z state;
+    class A,Z terminal;
+
+```
+
 Code Reviews are done by Contributors and Maintainers only and lie in the section *Pull Request* on the issue tracker.
 
 When planning to check a Pull Request, you can pick one from the (PR Overview)[https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/3], where all Pull Requests without an assigned reviewer are listed. 
