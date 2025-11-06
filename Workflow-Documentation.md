@@ -337,6 +337,41 @@ Creating a mod requires more than just code, we need textures, models, sounds an
 | [Code Review](#code-review)       |
 
 ## Translations
+
+```mermaid
+flowchart TD
+
+    %% ===== START =====
+    A([Want to contribute translations]):::terminal
+    A --> B[🌐 Check existing languages & status]
+    B -->|Language missing| C[📩 Contact Maintainers / Request on Crowdin]
+    B -->|Language available| D{Choose submission method}
+
+    %% ===== PATH A: CROWDIN =====
+    D -->|Use Crowdin <br>preferred| E[📝 Translate or correct text<br/>in Crowdin interface]
+    E --> F[💾 Save translations]
+    F --> G[👀 Proofreader review & approval]
+    G --> H[🔄 Crowdin sync creates PR on GitHub]
+    H --> I[✅ Contributor reviews & merges PR]
+
+    %% ===== PATH B: DISCORD =====
+    D -->|Use Discord<br>no account| K[📥 Download translation file<br/>from develop branch]
+    K --> L[✍️ Translate or correct entries locally]
+    L --> M[📤 Post file in #contributions<br/>with translation tag]
+    M --> N[⬆️ Contributor uploads translations<br/>to Crowdin project]
+    N --> G
+
+    %% ===== END =====
+    I --> Z([Translation Process Complete]):::terminal
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+
+    class A,B,C,D,E,F,G,H,I,K,L,M,N,Z state;
+    class A,Z terminal;
+```
+
 If you are looking to help with translations, you can see a list of all translation files and their status as of the latest release [here](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Translation-files). If you find mistakes within the translations, feel free to correct them within the defined workflows.
 If you are missing a language in general for the mod, please contact the maintainers or make a request on Crowdin to add the language. Translations may be submitted via Crowdin or alternatively via discord if you do not want to set up an Account. However Crowdin is the prefered way and makes it a lot more accessible as well.
 
