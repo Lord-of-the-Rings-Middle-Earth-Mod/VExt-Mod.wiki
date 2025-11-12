@@ -707,6 +707,25 @@ All of our versions should follow the structure `<major>.<minor>.<patch>-<prerel
 - `1.0.0+2.0.0`: The mod is compatible with Minecraft version 2.0.0 (e.g., after an incompatible change introduced by Minecraft).
 
 ## Planned Release
+```mermaid
+flowchart LR
+
+    %% ===== PHASE 1: PLANNING =====
+    A([🗓 Planning the Release]):::phase
+    A --> B[🎯 **Main Steps:**<br/>• Define scope & milestone<br/>• Move & prioritize issues<br/>• Create release branch<br/>• Estimate release date<br/>• Assign responsible maintainer<br/>• Announce release<br/>• GitHub + Discord event]
+
+    %% ===== PHASE 2: RELEASE DAY =====
+    B --> C([🚀 Release Day]):::phase
+    C --> D[🧩 **Main Steps:**<br/>• Stream release in #code-together<br/>• Increase version numbers<br/>• Verify changelog & contributors<br/>• Merge release branch ➜ master<br/>• Create GitHub Release + tag<br/>• Verify & smoke-test .jar]
+
+    %% ===== PHASE 3: POST-RELEASE =====
+    D --> E([📦 Post-Release Actions]):::phase
+    E --> F[📝 **Main Steps:**<br/>• Document release in issue<br/>• Close issue & milestone<br/>• Upload .jar to CurseForge<br/>&nbsp;&nbsp;&nbsp;& other platforms]
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef phase fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e
+
+```
 ### Planning the release
 Once we have planned the sice and scope of a release, a milestone will be created to capture the scope of the release.
 All Issue, that work towards said milestone/release will be linked to it. This will provide the maintainers with an overview, what still needs to be done until the release is ready to be released. An overview over all planned future releases is provided by our [Release Overview](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/4).
