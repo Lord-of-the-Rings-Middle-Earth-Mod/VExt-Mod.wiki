@@ -394,6 +394,46 @@ Once translations on discord have been approved, a Contributor will upload them 
 ## Art and Sounds
 As we want to give credit where we can, we try to keep a list of all content created for the mod and the creator of the content. Therefor, once your content is merged into develop, an entry will be made in the [art and sound list](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/wiki/Textures,-Models,-Animations-and-Sounds), with you as the creator.
 
+```mermaid
+flowchart TD
+
+    %% ===== START =====
+    A([Want to contribute assets<br/>textures, models, sounds, animations]):::terminal
+    A --> B[🎨 Check needed assets overview<br/>and filter by labels: texture/model/sound]
+    B --> C{Choose submission method}
+
+    %% ===== GITHUB PATH =====
+    C -->|Submit via GitHub| D[🌿 Go to issue branch<br/>or create new: feature/issueNumber-description]
+    D --> E[📂 Upload assets to correct location<br/>ask if unsure]
+    E --> F[💾 Commit changes]
+    F --> G[🧩 Issue continues normal development workflow]
+    G --> H[🔀 Merge into develop ➜ Credits added externally]
+
+    %% ===== DISCORD PATH =====
+    C -->|Submit via Discord| I[💬 Find or create post in #contributions<br/>named issueNumber-description]
+    I --> J[🏷 Apply tag: texture/model/sound]
+    J --> K[📤 Upload files in the post]
+    K --> L[👀 Contributor uploads to GitHub<br/>when issue is worked on]
+    L --> G
+
+    %% ===== ANIMATION PATH =====
+    C -->|Submit Animation via GitHub| M[🎞 Create new branch<br/>task/issueNumber-animation]
+    M --> N[📂 Upload animation files<br/>to correct location]
+    N --> O[💾 Commit changes]
+    O --> P[👨‍💻 Developer merges animation branch<br/>into their working branch]
+    P --> H
+
+    %% ===== END =====
+    H --> Z([Contribution Process Complete]):::terminal
+
+    %% ===== STYLE DEFINITIONS =====
+    classDef state fill:#e3f2fd,stroke:#1e88e5,stroke-width:1px,color:#0d47a1;
+    classDef terminal fill:#d0f0c0,stroke:#2e7d32,stroke-width:1px,color:#1b5e20,font-weight:bold;
+
+    class A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Z state;
+    class A,Z terminal;
+```
+
 ### Textures, Models and Sounds
 If you are interested in helping with Textures, Models or Sounds you can find an overview of what is needed [here](https://github.com/orgs/Lord-of-the-Rings-Middle-Earth-Mod/projects/2/views/8). Within the view, you are able to filter for the labels *needs texture*, *needs models* and *needs sounds* to just see those interesting for you. Issues with the status *Waiting* have priority over those with the status *In Progress*, issues with the status *To Do* or *Backlog* have the lowest priority.
 If you want to suggest a texture, model or sound to replace an existing one, feel free to submit it, however there is no guarantee the suggestion will be used.
