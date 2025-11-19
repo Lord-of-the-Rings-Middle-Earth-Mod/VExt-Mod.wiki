@@ -54,17 +54,25 @@ Considering a Minecraft block of 16x16x16 pixels being a cubic meter, a pixel is
 | [Block Textures](#block-textures) |
 | [Entity Textures](#entity-textures) |
 
-The texture of an object adds the details to the shape defined by the model.
-## HSV
+The texture of a model adds the details that define its shape, complementing the overall form established by the model itself. To achieve a coherent Minecraft-inspired style, all textures should adhere to principles of simplicity, clarity, and deliberate pixel placement. While this guide is primarily intended for the standard 16×16 resolution, the same principles apply to higher resolutions such as 32×32 or 64×64, with the only difference being the level of detail that can be incorporated.
 
-## Color Ramp and Palettes
+## HSV
+Color selection should be intentional and consistent, guided by the principles of Hue, Saturation, and Value (HSV). Hue determines the color family, saturation defines the intensity of the color, and value corresponds to its brightness. Proper use of HSV allows textures to convey material properties clearly while maintaining readability, even at small scales.
+
+## Color Ramps & Palettes
+Creating color ramps and palettes is a key part of Minecraft-style texturing. A ramp should usually start with a midtone, followed by the addition of a single shadow and highlight to establish the base shading. From there, additional shades can be added as needed to increase depth and detail. Shifting hue, saturation, or value between shades can help create subtle variations, preventing flatness and making the material feel more natural. Straight ramps, where only brightness changes, can be used selectively but often appear dull, so they should not dominate the texture.
 
 ## Shading
+Shading must be deliberate and precise, with each pixel carefully considered. Tools without automatic smoothing, such as the pencil, fill bucket, shape tool, or eraser, should be used exclusively. Anti-aliasing can be applied sparingly to soften edges, while dithering may be used to transition between pixel clusters, most commonly in a checkered pattern. It is important to avoid common shading artifacts such as banding, pillow shading, pancake shading, unnecessary dithering, and noise, as these distract from the shape and clarity of the texture. Mixels, or elements of conflicting resolution, should only appear when intentionally working at a higher resolution; otherwise, they break the visual cohesion and should be avoided entirely.
 
-## Lines and Shapes
+## Lines & Shapes
+Lines and shapes must remain clear and consistent, with jagged edges or unintended corners carefully corrected. Curves should be represented through careful pixel placement rather than through overcomplicated arrangements that obscure the intended form.
 
 ## Item Textures
+For items, textures should fit within a 16×16 grid. The shape is first defined with a midtone, followed by a darker outline to establish boundaries. Highlights and shadows are then applied, imagining the light source as coming from the top-left corner, and the palette is gradually expanded to define surface properties such as smoothness, roughness, translucency, or other material qualities.
 
 ## Block Textures
+Block textures must be visually coherent both individually and when placed next to other blocks. The tiling of a texture should be carefully checked early in the shading process to avoid repeating patterns or tiling artifacts that disrupt the appearance. Tools such as Blockbench’s Paint Mode or external editors with live 3D previews can be used to monitor how the texture behaves in context.
 
 ## Entity Textures
+Entity textures follow similar principles but require special attention to relative shading. Using box UV mapping, the top and front faces of an entity should be noticeably brighter than the bottom and back, creating a sense of depth and dimensionality. A template is used to establish the layout, and the initial color distribution is sketched before adding shadows, highlights, and additional shades. The relative placement of these shades should define material properties, while any shading artifacts from earlier steps must be removed to ensure a polished final texture.
