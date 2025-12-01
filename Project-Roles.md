@@ -1,6 +1,7 @@
 Within the Project, there are several roles defined, that each has their own permissions and responsibilities. 
 Those roles are: 
 
+- Collaborator: Everyone who provided input (bug report, suggestion that was used, texture, translation, etc.)
 - Contributor: Make regular contributions, show activity in general, can do code reviews
 - Moderator: Moderate the community, show activity and presence in chats
 - Maintainer: Maintain and organise the project, plan and execute releases, turn bug-reports and suggestions into issues, assist contributors
@@ -9,17 +10,23 @@ Those roles are:
 
 | Table of Contents |
 |:------------------|
+| [Collaborators](#collaborators) |
 | [Contributors](#contributors) |
 | [Moderators](#moderators) |
 | [Maintainers](#maintainers) |
 | [Lead Maintainer](#lead-maintainer) |
+
+## Collaborators
+> [!Tip]
+> A collaborator can be anyone who provided input, be it a bug-report, a suggestion or a contribution of other form.
+
+The full list of all collaborators is being maintained in the [Contributors](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File
 
 ## Contributors
 > [!Tip]
 > Contributors can be active in all areas of the Mod where we look for [contributions](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/README.md#how-to-contribute), and are not limited to code contributions.
 
 The *LotR ME Mod* has the following Contributors:
-- Bakbar
 - Marja2000
 
 ### How to become a Contributor
@@ -36,7 +43,7 @@ In order to check the above points the maintainers will get in contact with the 
 If all criteria are met to our satisfaction, the user will be granted triage access of the Contributor Role for 3 months. After the 3 months of triage access, the Maintainers will make a final decision based on the performance during the triage period.
 
 ### Advantages of being a contributor
-When becoming a Contributor, your name will be add to the list of Contributors in the [Contributors](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File.
+Contributors are listed not only in the [Contributors](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/task/setting-up-the-open-source-project/CONTRIBUTORS.md)-File, but also here on the wiki. Certain votings are limited to Contributors, which you as Contributor will have access to than.
 
 On discord you will be added to the Contributors-Role gaining the following:
 - Access to the contributor-lounge with `#contributor-hob`, `#contributor-chat` and `#contributor-votes`
@@ -72,6 +79,7 @@ Maintainers are responsible for the Release Management and turn bugreports and s
 
 The *LotR ME Mod* has the following Maintainers:
 - Ano_Jedt
+- Bakbar
 
 ### How to become a Maintainer
 Maintainers are chosen from the Contributors by the Lead-Maintainer.
