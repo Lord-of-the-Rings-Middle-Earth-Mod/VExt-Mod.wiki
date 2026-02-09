@@ -4,6 +4,9 @@
 
 The Lord of the Rings Middle Earth Mod (LotR ME Mod in short) is a Fabric Minecraft Mod, with the goal of bringing the world of J.R.R. Tolkiens Books into Minecraft, with a focus on the third age. This Mod is an open Source Project and as such welcoming anyone who is wishing to help.
 
+> [!Important]
+> As of now this is a Vanilla Extensions Mod with the plan to become a Lord of the Rings Mod for Minecraft. We currently are in the process of getting the permission to do so from Middle Earth Enterprises.
+
 A lot of the Projects Documentation is located within the source files of the project for ease of access.
 A good entry point is the [ReadMe](https://github.com/Lord-of-the-Rings-Middle-Earth-Mod/Lord-of-the-Rings-Middle-Earth-Mod/blob/master/README.md) file, that contains general information about the project and the mod.
 
